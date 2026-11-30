@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T21:31:42.183Z",
+ "updatedAt": "2026-11-30T10:55:09.546Z",
  "finished": true,
  "config": {
   "players": [
@@ -15407,82 +15407,73 @@
    ],
    "predictions": [
     {
-     "no": 289,
-     "home": "Utah Jazz",
-     "away": "Phoenix Suns",
-     "kickoff": "2026-11-29T22:00:00.000Z",
-     "homeProb": 0.27,
-     "winner": "Phoenix Suns",
+     "no": 297,
+     "home": "Charlotte Hornets",
+     "away": "Washington Wizards",
+     "kickoff": "2026-12-01T00:00:00.000Z",
+     "homeProb": 0.713,
+     "winner": "Charlotte Hornets",
+     "confidence": 71
+    },
+    {
+     "no": 298,
+     "home": "Detroit Pistons",
+     "away": "Denver Nuggets",
+     "kickoff": "2026-12-01T00:00:00.000Z",
+     "homeProb": 0.664,
+     "winner": "Detroit Pistons",
+     "confidence": 66
+    },
+    {
+     "no": 299,
+     "home": "Brooklyn Nets",
+     "away": "Oklahoma City Thunder",
+     "kickoff": "2026-12-01T00:30:00.000Z",
+     "homeProb": 0.266,
+     "winner": "Oklahoma City Thunder",
      "confidence": 73
     },
     {
-     "no": 290,
-     "home": "Cleveland Cavaliers",
-     "away": "Miami Heat",
-     "kickoff": "2026-11-29T23:00:00.000Z",
-     "homeProb": 0.509,
-     "winner": "Cleveland Cavaliers",
-     "confidence": 51
-    },
-    {
-     "no": 291,
-     "home": "Detroit Pistons",
-     "away": "Orlando Magic",
-     "kickoff": "2026-11-29T23:00:00.000Z",
-     "homeProb": 0.785,
-     "winner": "Detroit Pistons",
-     "confidence": 79
-    },
-    {
-     "no": 292,
-     "home": "New York Knicks",
-     "away": "Atlanta Hawks",
-     "kickoff": "2026-11-29T23:00:00.000Z",
-     "homeProb": 0.62,
-     "winner": "New York Knicks",
+     "no": 300,
+     "home": "Houston Rockets",
+     "away": "Los Angeles Lakers",
+     "kickoff": "2026-12-01T00:30:00.000Z",
+     "homeProb": 0.619,
+     "winner": "Houston Rockets",
      "confidence": 62
     },
     {
-     "no": 293,
-     "home": "Toronto Raptors",
-     "away": "Denver Nuggets",
-     "kickoff": "2026-11-29T23:00:00.000Z",
-     "homeProb": 0.39,
-     "winner": "Denver Nuggets",
-     "confidence": 61
+     "no": 301,
+     "home": "Dallas Mavericks",
+     "away": "Boston Celtics",
+     "kickoff": "2026-12-01T01:00:00.000Z",
+     "homeProb": 0.383,
+     "winner": "Boston Celtics",
+     "confidence": 62
     },
     {
-     "no": 294,
-     "home": "Portland Trail Blazers",
-     "away": "New Orleans Pelicans",
-     "kickoff": "2026-11-29T23:00:00.000Z",
-     "homeProb": 0.873,
-     "winner": "Portland Trail Blazers",
+     "no": 302,
+     "home": "Milwaukee Bucks",
+     "away": "San Antonio Spurs",
+     "kickoff": "2026-12-01T01:00:00.000Z",
+     "homeProb": 0.127,
+     "winner": "San Antonio Spurs",
      "confidence": 87
     },
     {
-     "no": 295,
-     "home": "Golden State Warriors",
-     "away": "LA Clippers",
-     "kickoff": "2026-11-30T01:30:00.000Z",
-     "homeProb": 0.668,
-     "winner": "Golden State Warriors",
-     "confidence": 67
-    },
-    {
-     "no": 296,
+     "no": 303,
      "home": "Sacramento Kings",
-     "away": "Minnesota Timberwolves",
-     "kickoff": "2026-11-30T02:00:00.000Z",
-     "homeProb": 0.186,
-     "winner": "Minnesota Timberwolves",
-     "confidence": 81
+     "away": "New Orleans Pelicans",
+     "kickoff": "2026-12-01T03:00:00.000Z",
+     "homeProb": 0.48,
+     "winner": "New Orleans Pelicans",
+     "confidence": 52
     }
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-11-29T22:00:00.000Z",
-   "nextRoundNumber": 20261129,
+   "nextKickoff": "2026-12-01T00:00:00.000Z",
+   "nextRoundNumber": 20261130,
    "seasonOver": false,
    "lastKickoff": "2026-11-29T01:30:00.000Z",
    "teams": 30,
@@ -21814,7 +21805,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-11-29T21:31:41.758Z"
+    "updatedAt": "2026-11-30T10:55:09.164Z"
    }
   },
   "afl": {
@@ -35659,21 +35650,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-11-30T01:20:00.000Z",
+   "nextKickoff": "2026-12-01T01:15:00.000Z",
    "nextRoundNumber": 12,
    "teams": 32,
    "expectedStart": "10 September 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 170,
-     "home": "Cleveland Browns",
-     "away": "Las Vegas Raiders",
-     "kickoff": "2026-11-30T01:20:00.000Z",
-     "homeProb": 0.677,
-     "winner": "Cleveland Browns",
-     "confidence": 68
-    },
     {
      "no": 179,
      "home": "Tampa Bay Buccaneers",
@@ -43283,110 +43265,110 @@
     "predictions": [
      {
       "no": 225,
-      "home": 0.354,
-      "away": 0.396,
-      "draw": 0.25,
-      "xgHome": 1.488,
-      "xgAway": 1.586,
+      "home": 0.351,
+      "away": 0.398,
+      "draw": 0.251,
+      "xgHome": 1.47,
+      "xgAway": 1.579,
       "ready": true
      },
      {
       "no": 217,
-      "home": 0.416,
-      "away": 0.319,
-      "draw": 0.265,
-      "xgHome": 1.49,
-      "xgAway": 1.276,
+      "home": 0.435,
+      "away": 0.306,
+      "draw": 0.259,
+      "xgHome": 1.571,
+      "xgAway": 1.282,
       "ready": true
      },
      {
       "no": 218,
-      "home": 0.424,
-      "away": 0.305,
-      "draw": 0.271,
-      "xgHome": 1.448,
-      "xgAway": 1.192,
+      "home": 0.4,
+      "away": 0.325,
+      "draw": 0.275,
+      "xgHome": 1.384,
+      "xgAway": 1.224,
       "ready": true
      },
      {
       "no": 222,
-      "home": 0.705,
-      "away": 0.115,
-      "draw": 0.18,
-      "xgHome": 2.371,
-      "xgAway": 0.863,
+      "home": 0.692,
+      "away": 0.121,
+      "draw": 0.187,
+      "xgHome": 2.299,
+      "xgAway": 0.864,
       "ready": true
      },
      {
       "no": 227,
-      "home": 0.367,
-      "away": 0.359,
-      "draw": 0.275,
-      "xgHome": 1.322,
-      "xgAway": 1.304,
+      "home": 0.373,
+      "away": 0.349,
+      "draw": 0.277,
+      "xgHome": 1.318,
+      "xgAway": 1.267,
       "ready": true
      },
      {
       "no": 220,
-      "home": 0.619,
-      "away": 0.182,
-      "draw": 0.198,
-      "xgHome": 2.333,
-      "xgAway": 1.214,
+      "home": 0.589,
+      "away": 0.2,
+      "draw": 0.211,
+      "xgHome": 2.174,
+      "xgAway": 1.207,
       "ready": true
      },
      {
       "no": 221,
-      "home": 0.279,
-      "away": 0.445,
-      "draw": 0.276,
-      "xgHome": 1.089,
-      "xgAway": 1.44,
+      "home": 0.294,
+      "away": 0.433,
+      "draw": 0.273,
+      "xgHome": 1.148,
+      "xgAway": 1.445,
       "ready": true
      },
      {
       "no": 223,
       "home": 0.536,
-      "away": 0.215,
-      "draw": 0.249,
-      "xgHome": 1.727,
-      "xgAway": 1.011,
+      "away": 0.213,
+      "draw": 0.251,
+      "xgHome": 1.703,
+      "xgAway": 0.988,
       "ready": true
      },
      {
       "no": 224,
-      "home": 0.35,
-      "away": 0.35,
-      "draw": 0.3,
-      "xgHome": 1.131,
-      "xgAway": 1.131,
+      "home": 0.345,
+      "away": 0.351,
+      "draw": 0.304,
+      "xgHome": 1.097,
+      "xgAway": 1.11,
       "ready": true
      },
      {
       "no": 226,
-      "home": 0.403,
-      "away": 0.317,
+      "home": 0.398,
+      "away": 0.322,
       "draw": 0.28,
-      "xgHome": 1.354,
-      "xgAway": 1.172,
+      "xgHome": 1.343,
+      "xgAway": 1.183,
       "ready": true
      },
      {
       "no": 228,
-      "home": 0.438,
-      "away": 0.302,
-      "draw": 0.26,
-      "xgHome": 1.565,
-      "xgAway": 1.262,
+      "home": 0.429,
+      "away": 0.305,
+      "draw": 0.266,
+      "xgHome": 1.502,
+      "xgAway": 1.23,
       "ready": true
      },
      {
       "no": 219,
-      "home": 0.493,
-      "away": 0.259,
-      "draw": 0.248,
-      "xgHome": 1.736,
-      "xgAway": 1.203,
+      "home": 0.502,
+      "away": 0.251,
+      "draw": 0.247,
+      "xgHome": 1.746,
+      "xgAway": 1.175,
       "ready": true
      }
     ],
@@ -43399,7 +43381,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-11-29T21:31:40.408Z",
+    "updatedAt": "2026-11-30T10:55:07.654Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -47120,92 +47102,92 @@
     "predictions": [
      {
       "no": 125,
-      "home": 0.463,
-      "away": 0.296,
-      "draw": 0.241,
-      "xgHome": 1.789,
-      "xgAway": 1.396,
+      "home": 0.431,
+      "away": 0.327,
+      "draw": 0.242,
+      "xgHome": 1.73,
+      "xgAway": 1.485,
       "ready": true
      },
      {
       "no": 124,
-      "home": 0.585,
-      "away": 0.198,
-      "draw": 0.217,
-      "xgHome": 2.089,
-      "xgAway": 1.15,
+      "home": 0.581,
+      "away": 0.204,
+      "draw": 0.215,
+      "xgHome": 2.122,
+      "xgAway": 1.195,
       "ready": true
      },
      {
       "no": 126,
-      "home": 0.428,
+      "home": 0.44,
       "away": 0.283,
-      "draw": 0.289,
-      "xgHome": 1.326,
-      "xgAway": 1.03,
+      "draw": 0.277,
+      "xgHome": 1.424,
+      "xgAway": 1.092,
       "ready": true
      },
      {
       "no": 127,
-      "home": 0.587,
-      "away": 0.173,
+      "home": 0.592,
+      "away": 0.167,
       "draw": 0.24,
-      "xgHome": 1.793,
-      "xgAway": 0.867,
+      "xgHome": 1.78,
+      "xgAway": 0.836,
       "ready": true
      },
      {
       "no": 128,
-      "home": 0.575,
-      "away": 0.19,
-      "draw": 0.235,
-      "xgHome": 1.861,
-      "xgAway": 0.978,
+      "home": 0.552,
+      "away": 0.207,
+      "draw": 0.241,
+      "xgHome": 1.81,
+      "xgAway": 1.026,
       "ready": true
      },
      {
       "no": 121,
-      "home": 0.383,
-      "away": 0.351,
-      "draw": 0.266,
-      "xgHome": 1.425,
-      "xgAway": 1.355,
+      "home": 0.39,
+      "away": 0.342,
+      "draw": 0.268,
+      "xgHome": 1.422,
+      "xgAway": 1.317,
       "ready": true
      },
      {
       "no": 122,
-      "home": 0.46,
-      "away": 0.279,
+      "home": 0.461,
+      "away": 0.278,
       "draw": 0.261,
-      "xgHome": 1.575,
-      "xgAway": 1.176,
+      "xgHome": 1.581,
+      "xgAway": 1.177,
       "ready": true
      },
      {
       "no": 123,
-      "home": 0.274,
-      "away": 0.439,
-      "draw": 0.287,
-      "xgHome": 1.01,
-      "xgAway": 1.35,
+      "home": 0.297,
+      "away": 0.417,
+      "draw": 0.286,
+      "xgHome": 1.085,
+      "xgAway": 1.334,
       "ready": true
      },
      {
       "no": 129,
-      "home": 0.408,
-      "away": 0.35,
+      "home": 0.427,
+      "away": 0.331,
       "draw": 0.242,
-      "xgHome": 1.696,
-      "xgAway": 1.56,
+      "xgHome": 1.729,
+      "xgAway": 1.504,
       "ready": true
      },
      {
       "no": 130,
-      "home": 0.426,
-      "away": 0.283,
-      "draw": 0.291,
-      "xgHome": 1.312,
-      "xgAway": 1.02,
+      "home": 0.445,
+      "away": 0.266,
+      "draw": 0.289,
+      "xgHome": 1.347,
+      "xgAway": 0.98,
       "ready": true
      }
     ],
@@ -47218,7 +47200,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-11-29T21:31:41.756Z",
+    "updatedAt": "2026-11-30T10:55:09.161Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -50479,11 +50461,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-05T20:54:14.224Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — RL World Cup odds failed (HTTP 404); NBA odds fetched (closing); EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-06T01:18:47.322Z",
    "source": "scheduled",
    "note": "betting-era refresh — RL World Cup odds failed (HTTP 404); NBA odds fetched (closing); EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -50777,6 +50754,11 @@
    "ts": "2026-11-29T21:31:42.183Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched (closing); EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-11-30T10:55:09.546Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
