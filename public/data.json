@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T17:49:21.778Z",
+ "updatedAt": "2026-12-04T21:45:37.682Z",
  "finished": true,
  "config": {
   "players": [
@@ -22355,7 +22355,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-04T17:49:21.191Z"
+    "updatedAt": "2026-12-04T21:45:37.261Z"
    }
   },
   "afl": {
@@ -41170,19 +41170,6 @@
    ],
    "predictions": [
     {
-     "no": 225,
-     "home": "Sheffield United",
-     "away": "West Ham United",
-     "kickoff": "2026-12-04T20:00:00.000Z",
-     "homeProb": 0.387,
-     "drawProb": 0.294,
-     "awayProb": 0.319,
-     "winner": "Sheffield United",
-     "confidence": 39,
-     "dcTeam": "Sheffield United",
-     "dcProb": 0.681
-    },
-    {
      "no": 217,
      "home": "Bolton Wanderers",
      "away": "Blackburn Rovers",
@@ -41328,7 +41315,7 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-04T20:00:00.000Z",
+   "nextKickoff": "2026-12-05T12:30:00.000Z",
    "nextRoundNumber": 19,
    "teams": 30,
    "expectedStart": "14 August 2026",
@@ -44372,19 +44359,10 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "loggedAt": "2026-11-29T15:20:59.052Z",
       "status": "pending",
-      "closePrice": 1.73
+      "closePrice": 1.72
      }
     ],
     "predictions": [
-     {
-      "no": 225,
-      "home": 0.351,
-      "away": 0.397,
-      "draw": 0.251,
-      "xgHome": 1.471,
-      "xgAway": 1.577,
-      "ready": true
-     },
      {
       "no": 217,
       "home": 0.435,
@@ -44408,7 +44386,7 @@
       "home": 0.691,
       "away": 0.122,
       "draw": 0.187,
-      "xgHome": 2.296,
+      "xgHome": 2.295,
       "xgAway": 0.865,
       "ready": true
      },
@@ -44494,7 +44472,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-04T17:49:19.899Z",
+    "updatedAt": "2026-12-04T21:45:36.088Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -48742,7 +48720,7 @@
       "home": 0.533,
       "away": 0.243,
       "draw": 0.224,
-      "xgHome": 2.025,
+      "xgHome": 2.024,
       "xgAway": 1.318,
       "ready": true
      },
@@ -48801,7 +48779,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-04T17:49:21.188Z",
+    "updatedAt": "2026-12-04T21:45:37.259Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -52062,11 +52040,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-08T18:36:21.996Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched; NFL odds fetched (closing); MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-09T00:23:14.251Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -52358,6 +52331,11 @@
   },
   {
    "ts": "2026-12-04T17:49:21.778Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-04T21:45:37.682Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
