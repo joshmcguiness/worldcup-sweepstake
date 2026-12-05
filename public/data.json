@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T15:25:57.059Z",
+ "updatedAt": "2026-12-05T21:39:55.940Z",
  "finished": true,
  "config": {
   "players": [
@@ -9349,7 +9349,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -1.6% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.57
+      "closePrice": 1.59
      }
     ],
     "slate": [
@@ -22399,7 +22399,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-05T15:25:56.679Z"
+    "updatedAt": "2026-12-05T21:39:55.613Z"
    }
   },
   "afl": {
@@ -44192,7 +44192,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-05T15:25:55.148Z",
+    "updatedAt": "2026-12-05T21:39:54.472Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -46033,38 +46033,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-05T17:30:00.000Z",
+   "nextKickoff": "2026-12-06T14:00:00.000Z",
    "nextRoundNumber": 14,
    "teams": 23,
    "expectedStart": "mid-August 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 139,
-     "home": "Nott'm Forest",
-     "away": "Brighton",
-     "kickoff": "2026-12-05T17:30:00.000Z",
-     "homeProb": 0.319,
-     "drawProb": 0.294,
-     "awayProb": 0.387,
-     "winner": "Brighton",
-     "confidence": 39,
-     "dcTeam": "Brighton",
-     "dcProb": 0.681
-    },
-    {
-     "no": 133,
-     "home": "Brentford",
-     "away": "Man City",
-     "kickoff": "2026-12-05T20:00:00.000Z",
-     "homeProb": 0.323,
-     "drawProb": 0.298,
-     "awayProb": 0.379,
-     "winner": "Man City",
-     "confidence": 38,
-     "dcTeam": "Man City",
-     "dcProb": 0.677
-    },
     {
      "no": 135,
      "home": "Everton",
@@ -48335,24 +48309,6 @@
     ],
     "predictions": [
      {
-      "no": 139,
-      "home": 0.312,
-      "away": 0.406,
-      "draw": 0.282,
-      "xgHome": 1.146,
-      "xgAway": 1.341,
-      "ready": true
-     },
-     {
-      "no": 133,
-      "home": 0.347,
-      "away": 0.392,
-      "draw": 0.261,
-      "xgHome": 1.385,
-      "xgAway": 1.484,
-      "ready": true
-     },
-     {
       "no": 135,
       "home": 0.413,
       "away": 0.297,
@@ -48389,7 +48345,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-05T15:25:56.678Z",
+    "updatedAt": "2026-12-05T21:39:55.612Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -51650,11 +51606,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-09T08:57:46.975Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — RL World Cup early odds failed (HTTP 404); NBA odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-09T23:14:55.618Z",
    "source": "scheduled",
    "note": "betting-era refresh — RL World Cup early odds failed (HTTP 404); NBA odds fetched (closing); MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -51948,6 +51899,11 @@
    "ts": "2026-12-05T15:25:57.059Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-05T21:39:55.940Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched (closing); EFL Championship odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
