@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T21:45:37.682Z",
+ "updatedAt": "2026-12-05T15:25:57.059Z",
  "finished": true,
  "config": {
   "players": [
@@ -8974,10 +8974,10 @@
     "Brooklyn Nets": 1334.7,
     "Orlando Magic": 1524.9,
     "Miami Heat": 1598.1,
-    "Atlanta Hawks": 1576.5,
+    "Atlanta Hawks": 1589.4,
     "Toronto Raptors": 1467.3,
     "Boston Celtics": 1659.7,
-    "Philadelphia 76ers": 1604.8,
+    "Philadelphia 76ers": 1591.9,
     "Chicago Bulls": 1411.6,
     "Detroit Pistons": 1645.5,
     "Memphis Grizzlies": 1499.1,
@@ -8986,8 +8986,8 @@
     "Washington Wizards": 1321.4,
     "Utah Jazz": 1335.1,
     "LA Clippers": 1414.9,
-    "Dallas Mavericks": 1478.8,
-    "San Antonio Spurs": 1695.7,
+    "Dallas Mavericks": 1471.8,
+    "San Antonio Spurs": 1702.7,
     "Phoenix Suns": 1493.8,
     "Sacramento Kings": 1261.3,
     "Portland Trail Blazers": 1620.7,
@@ -9320,11 +9320,88 @@
     320,
     322,
     323,
-    325
+    325,
+    327,
+    328
    ],
-   "eloGames": 325,
+   "eloGames": 327,
    "bootstrappedFrom": "nba-2025",
-   "book": null,
+   "book": {
+    "round": 20261205,
+    "bets": [
+     {
+      "id": "nba-r20261205-329",
+      "round": 20261205,
+      "no": 329,
+      "team": "Portland Trail Blazers",
+      "opp": "Memphis Grizzlies",
+      "home": true,
+      "kickoff": "2026-12-06T03:00:00.000Z",
+      "prob": 0.74,
+      "price": 1.57,
+      "edge": 0.162,
+      "stake": 50,
+      "payoutOdds": 1.57,
+      "name": "Portland Trail Blazers Value Call",
+      "selection": "Portland Trail Blazers to beat Memphis Grizzlies",
+      "comment": "Elo's #7 side, conceding 109.6 a game, against Memphis Grizzlies, who've lost 3 of their last 5 (despite losing the Round 20261029 meeting by 21). The market prices this 64%; the ratings say 74%. At $1.57, a 16% edge.",
+      "edgeCause": "model-signal",
+      "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
+      "warning": "rolling 20-bet CLV is -1.6% — half stakes until it beats the close again",
+      "status": "pending",
+      "closePrice": 1.57
+     }
+    ],
+    "slate": [
+     {
+      "no": 326,
+      "home": "Detroit Pistons",
+      "away": "Boston Celtics",
+      "kickoff": "2026-12-06T00:30:00.000Z",
+      "homeProb": 0.566,
+      "awayProb": 0.434,
+      "marketProb": 0.348,
+      "homePrice": 2.75,
+      "awayPrice": 1.47,
+      "homeEdge": 0.556,
+      "awayEdge": -0.362,
+      "bestTeam": "Detroit Pistons",
+      "bestEdge": 0.556,
+      "edgeCause": "implausible",
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 329,
+      "home": "Portland Trail Blazers",
+      "away": "Memphis Grizzlies",
+      "kickoff": "2026-12-06T03:00:00.000Z",
+      "homeProb": 0.74,
+      "awayProb": 0.26,
+      "marketProb": 0.611,
+      "homePrice": 1.57,
+      "awayPrice": 2.47,
+      "homeEdge": 0.162,
+      "awayEdge": -0.358,
+      "bestTeam": "Portland Trail Blazers",
+      "bestEdge": 0.162,
+      "edgeCause": "model-signal",
+      "value": true,
+      "picked": true,
+      "warning": null
+     }
+    ],
+    "diagnostics": {
+     "byCause": {
+      "model-signal": 1
+     },
+     "rejectedByCause": {
+      "implausible": 1
+     }
+    },
+    "generatedAt": "2026-12-05T15:25:32.391Z"
+   },
    "history": [
     {
      "round": 20261021,
@@ -16024,35 +16101,35 @@
    ],
    "predictions": [
     {
-     "no": 327,
-     "home": "Atlanta Hawks",
-     "away": "Philadelphia 76ers",
-     "kickoff": "2026-12-05T00:00:00.000Z",
-     "homeProb": 0.545,
-     "winner": "Atlanta Hawks",
-     "confidence": 55
+     "no": 326,
+     "home": "Detroit Pistons",
+     "away": "Boston Celtics",
+     "kickoff": "2026-12-06T00:30:00.000Z",
+     "homeProb": 0.566,
+     "winner": "Detroit Pistons",
+     "confidence": 57
     },
     {
-     "no": 328,
-     "home": "Dallas Mavericks",
-     "away": "San Antonio Spurs",
-     "kickoff": "2026-12-05T02:30:00.000Z",
-     "homeProb": 0.288,
-     "winner": "San Antonio Spurs",
-     "confidence": 71
+     "no": 329,
+     "home": "Portland Trail Blazers",
+     "away": "Memphis Grizzlies",
+     "kickoff": "2026-12-06T03:00:00.000Z",
+     "homeProb": 0.74,
+     "winner": "Portland Trail Blazers",
+     "confidence": 74
     }
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-05T00:00:00.000Z",
-   "nextRoundNumber": 20261204,
+   "nextKickoff": "2026-12-06T00:30:00.000Z",
+   "nextRoundNumber": 20261205,
    "seasonOver": false,
-   "lastKickoff": "2026-12-04T03:00:00.000Z",
+   "lastKickoff": "2026-12-05T02:30:00.000Z",
    "teams": 30,
    "pickRecord": {
-    "correct": 210,
-    "graded": 325,
-    "pct": 64.6,
+    "correct": 212,
+    "graded": 327,
+    "pct": 64.8,
     "bands": [
      {
       "label": "45–55%",
@@ -16062,112 +16139,52 @@
      },
      {
       "label": "55–65%",
-      "n": 80,
-      "correct": 49,
-      "pct": 61
+      "n": 81,
+      "correct": 50,
+      "pct": 62
      },
      {
       "label": "65%+",
-      "n": 216,
-      "correct": 148,
+      "n": 217,
+      "correct": 149,
       "pct": 69
      }
     ],
     "recent": {
      "rounds": 5,
-     "correct": 23,
-     "graded": 39,
-     "pct": 59
+     "correct": 20,
+     "graded": 31,
+     "pct": 64.5
     }
    },
    "lastRound": {
-    "round": 20261203,
+    "round": 20261204,
     "games": [
      {
-      "no": 322,
-      "home": "Miami Heat",
-      "away": "Washington Wizards",
-      "hs": 125,
-      "as": 121,
-      "pick": "Miami Heat",
-      "confidence": 87,
-      "winner": "Miami Heat",
+      "no": 327,
+      "home": "Atlanta Hawks",
+      "away": "Philadelphia 76ers",
+      "hs": 107,
+      "as": 98,
+      "pick": "Atlanta Hawks",
+      "confidence": 55,
+      "winner": "Atlanta Hawks",
       "correct": true
      },
      {
-      "no": 323,
-      "home": "Chicago Bulls",
-      "away": "Cleveland Cavaliers",
-      "hs": 104,
-      "as": 116,
-      "pick": "Chicago Bulls",
-      "confidence": 52,
-      "winner": "Cleveland Cavaliers",
-      "correct": false
-     },
-     {
-      "no": 325,
-      "home": "Portland Trail Blazers",
-      "away": "Utah Jazz",
-      "hs": 118,
-      "as": 109,
-      "pick": "Portland Trail Blazers",
-      "confidence": 88,
-      "winner": "Portland Trail Blazers",
+      "no": 328,
+      "home": "Dallas Mavericks",
+      "away": "San Antonio Spurs",
+      "hs": 122,
+      "as": 129,
+      "pick": "San Antonio Spurs",
+      "confidence": 71,
+      "winner": "San Antonio Spurs",
       "correct": true
      }
     ]
    },
    "reviews": [
-    {
-     "round": 20261119,
-     "games": [
-      {
-       "no": 223,
-       "home": "Memphis Grizzlies",
-       "away": "Golden State Warriors",
-       "hs": 126,
-       "as": 98,
-       "pick": "Memphis Grizzlies",
-       "confidence": 59,
-       "winner": "Memphis Grizzlies",
-       "correct": true
-      },
-      {
-       "no": 224,
-       "home": "Milwaukee Bucks",
-       "away": "Portland Trail Blazers",
-       "hs": 114,
-       "as": 124,
-       "pick": "Portland Trail Blazers",
-       "confidence": 80,
-       "winner": "Portland Trail Blazers",
-       "correct": true
-      },
-      {
-       "no": 225,
-       "home": "Minnesota Timberwolves",
-       "away": "New York Knicks",
-       "hs": 99,
-       "as": 102,
-       "pick": "Minnesota Timberwolves",
-       "confidence": 59,
-       "winner": "New York Knicks",
-       "correct": false
-      },
-      {
-       "no": 226,
-       "home": "San Antonio Spurs",
-       "away": "LA Clippers",
-       "hs": 124,
-       "as": 112,
-       "pick": "San Antonio Spurs",
-       "confidence": 87,
-       "winner": "San Antonio Spurs",
-       "correct": true
-      }
-     ]
-    },
     {
      "round": 20261120,
      "games": [
@@ -17318,6 +17335,33 @@
        "pick": "Portland Trail Blazers",
        "confidence": 88,
        "winner": "Portland Trail Blazers",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "round": 20261204,
+     "games": [
+      {
+       "no": 327,
+       "home": "Atlanta Hawks",
+       "away": "Philadelphia 76ers",
+       "hs": 107,
+       "as": 98,
+       "pick": "Atlanta Hawks",
+       "confidence": 55,
+       "winner": "Atlanta Hawks",
+       "correct": true
+      },
+      {
+       "no": 328,
+       "home": "Dallas Mavericks",
+       "away": "San Antonio Spurs",
+       "hs": 122,
+       "as": 129,
+       "pick": "San Antonio Spurs",
+       "confidence": 71,
+       "winner": "San Antonio Spurs",
        "correct": true
       }
      ]
@@ -22355,7 +22399,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-04T21:45:37.261Z"
+    "updatedAt": "2026-12-05T15:25:56.679Z"
    }
   },
   "afl": {
@@ -38797,7 +38841,7 @@
     "Derby County": 1408.6,
     "West Bromwich Albion": 1581.2,
     "Blackburn Rovers": 1515,
-    "Sheffield United": 1512.3,
+    "Sheffield United": 1510.7,
     "Bristol City": 1441.5,
     "Leicester City": 1452.3,
     "Sheffield Wednesday": 1346.8,
@@ -38805,7 +38849,7 @@
     "Bolton Wanderers": 1474.6,
     "Lincoln City": 1422.5,
     "Burnley": 1439.6,
-    "West Ham United": 1518.4,
+    "West Ham United": 1520,
     "Cardiff City": 1447.2
    },
    "rated": [
@@ -39024,9 +39068,10 @@
     214,
     215,
     216,
-    213
+    213,
+    225
    ],
-   "eloGames": 216,
+   "eloGames": 217,
    "bootstrappedFrom": "championship-2025",
    "book": null,
    "history": [
@@ -41170,136 +41215,6 @@
    ],
    "predictions": [
     {
-     "no": 217,
-     "home": "Bolton Wanderers",
-     "away": "Blackburn Rovers",
-     "kickoff": "2026-12-05T12:30:00.000Z",
-     "homeProb": 0.34,
-     "drawProb": 0.32,
-     "awayProb": 0.34,
-     "winner": "Bolton Wanderers",
-     "confidence": 34,
-     "dcTeam": "Bolton Wanderers",
-     "dcProb": 0.66
-    },
-    {
-     "no": 218,
-     "home": "Bristol City",
-     "away": "Swansea City",
-     "kickoff": "2026-12-05T12:30:00.000Z",
-     "homeProb": 0.301,
-     "drawProb": 0.275,
-     "awayProb": 0.424,
-     "winner": "Swansea City",
-     "confidence": 42,
-     "dcTeam": "Swansea City",
-     "dcProb": 0.699
-    },
-    {
-     "no": 222,
-     "home": "Middlesbrough",
-     "away": "Derby County",
-     "kickoff": "2026-12-05T12:30:00.000Z",
-     "homeProb": 0.643,
-     "drawProb": 0.182,
-     "awayProb": 0.175,
-     "winner": "Middlesbrough",
-     "confidence": 64,
-     "dcTeam": "Middlesbrough",
-     "dcProb": 0.825
-    },
-    {
-     "no": 227,
-     "home": "Watford",
-     "away": "Millwall",
-     "kickoff": "2026-12-05T12:30:00.000Z",
-     "homeProb": 0.325,
-     "drawProb": 0.301,
-     "awayProb": 0.374,
-     "winner": "Millwall",
-     "confidence": 37,
-     "dcTeam": "Millwall",
-     "dcProb": 0.675
-    },
-    {
-     "no": 220,
-     "home": "Cardiff City",
-     "away": "Lincoln City",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.431,
-     "drawProb": 0.272,
-     "awayProb": 0.297,
-     "winner": "Cardiff City",
-     "confidence": 43,
-     "dcTeam": "Cardiff City",
-     "dcProb": 0.703
-    },
-    {
-     "no": 221,
-     "home": "Charlton Athletic",
-     "away": "Birmingham City",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.276,
-     "drawProb": 0.254,
-     "awayProb": 0.47,
-     "winner": "Birmingham City",
-     "confidence": 47,
-     "dcTeam": "Birmingham City",
-     "dcProb": 0.724
-    },
-    {
-     "no": 223,
-     "home": "Norwich City",
-     "away": "Wrexham",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.378,
-     "drawProb": 0.299,
-     "awayProb": 0.323,
-     "winner": "Norwich City",
-     "confidence": 38,
-     "dcTeam": "Norwich City",
-     "dcProb": 0.677
-    },
-    {
-     "no": 224,
-     "home": "Portsmouth",
-     "away": "West Bromwich Albion",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.32,
-     "drawProb": 0.295,
-     "awayProb": 0.385,
-     "winner": "West Bromwich Albion",
-     "confidence": 39,
-     "dcTeam": "West Bromwich Albion",
-     "dcProb": 0.68
-    },
-    {
-     "no": 226,
-     "home": "Stoke City",
-     "away": "Queens Park Rangers",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.423,
-     "drawProb": 0.276,
-     "awayProb": 0.301,
-     "winner": "Stoke City",
-     "confidence": 42,
-     "dcTeam": "Stoke City",
-     "dcProb": 0.699
-    },
-    {
-     "no": 228,
-     "home": "Wolverhampton Wanderers",
-     "away": "Southampton",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.327,
-     "drawProb": 0.303,
-     "awayProb": 0.37,
-     "winner": "Southampton",
-     "confidence": 37,
-     "dcTeam": "Southampton",
-     "dcProb": 0.673
-    },
-    {
      "no": 219,
      "home": "Burnley",
      "away": "Preston North End",
@@ -41315,7 +41230,7 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-05T12:30:00.000Z",
+   "nextKickoff": "2026-12-06T12:00:00.000Z",
    "nextRoundNumber": 19,
    "teams": 30,
    "expectedStart": "14 August 2026",
@@ -41664,12 +41579,12 @@
    },
    "pickRecord": {
     "correct": 93,
-    "graded": 216,
-    "pct": 43.1,
+    "graded": 217,
+    "pct": 42.9,
     "bands": [
      {
       "label": "45–55%",
-      "n": 200,
+      "n": 201,
       "correct": 82,
       "pct": 41
      },
@@ -41688,145 +41603,24 @@
     ],
     "recent": {
      "rounds": 5,
-     "correct": 27,
-     "graded": 60,
-     "pct": 45
+     "correct": 23,
+     "graded": 49,
+     "pct": 46.9
     }
    },
    "lastRound": {
-    "round": 18,
+    "round": 19,
     "games": [
      {
-      "no": 212,
-      "home": "Southampton",
-      "away": "Middlesbrough",
-      "hs": 2,
-      "as": 0,
-      "pick": "Southampton",
-      "confidence": 41,
-      "winner": "Southampton",
-      "correct": true
-     },
-     {
-      "no": 206,
-      "home": "Blackburn Rovers",
-      "away": "Charlton Athletic",
-      "hs": 1,
-      "as": 0,
-      "pick": "Blackburn Rovers",
-      "confidence": 49,
-      "winner": "Blackburn Rovers",
-      "correct": true
-     },
-     {
-      "no": 208,
-      "home": "Lincoln City",
-      "away": "Wolverhampton Wanderers",
-      "hs": 0,
-      "as": 0,
-      "pick": "Wolverhampton Wanderers",
-      "confidence": 50,
-      "winner": "Draw",
-      "correct": false
-     },
-     {
-      "no": 210,
-      "home": "Preston North End",
-      "away": "Norwich City",
+      "no": 225,
+      "home": "Sheffield United",
+      "away": "West Ham United",
       "hs": 1,
       "as": 1,
-      "pick": "Norwich City",
-      "confidence": 44,
+      "pick": "Sheffield United",
+      "confidence": 39,
       "winner": "Draw",
       "correct": false
-     },
-     {
-      "no": 205,
-      "home": "Birmingham City",
-      "away": "Bolton Wanderers",
-      "hs": 2,
-      "as": 4,
-      "pick": "Birmingham City",
-      "confidence": 58,
-      "winner": "Bolton Wanderers",
-      "correct": false
-     },
-     {
-      "no": 207,
-      "home": "Derby County",
-      "away": "Watford",
-      "hs": 0,
-      "as": 0,
-      "pick": "Derby County",
-      "confidence": 42,
-      "winner": "Draw",
-      "correct": false
-     },
-     {
-      "no": 209,
-      "home": "Millwall",
-      "away": "Burnley",
-      "hs": 0,
-      "as": 1,
-      "pick": "Millwall",
-      "confidence": 49,
-      "winner": "Burnley",
-      "correct": false
-     },
-     {
-      "no": 211,
-      "home": "Queens Park Rangers",
-      "away": "Sheffield United",
-      "hs": 1,
-      "as": 1,
-      "pick": "Queens Park Rangers",
-      "confidence": 43,
-      "winner": "Draw",
-      "correct": false
-     },
-     {
-      "no": 214,
-      "home": "West Bromwich Albion",
-      "away": "Bristol City",
-      "hs": 1,
-      "as": 0,
-      "pick": "West Bromwich Albion",
-      "confidence": 56,
-      "winner": "West Bromwich Albion",
-      "correct": true
-     },
-     {
-      "no": 215,
-      "home": "West Ham United",
-      "away": "Stoke City",
-      "hs": 1,
-      "as": 0,
-      "pick": "Stoke City",
-      "confidence": 37,
-      "winner": "West Ham United",
-      "correct": false
-     },
-     {
-      "no": 216,
-      "home": "Wrexham",
-      "away": "Portsmouth",
-      "hs": 1,
-      "as": 0,
-      "pick": "Wrexham",
-      "confidence": 40,
-      "winner": "Wrexham",
-      "correct": true
-     },
-     {
-      "no": 213,
-      "home": "Swansea City",
-      "away": "Cardiff City",
-      "hs": 3,
-      "as": 0,
-      "pick": "Swansea City",
-      "confidence": 50,
-      "winner": "Swansea City",
-      "correct": true
      }
     ]
    },
@@ -44296,6 +44090,22 @@
        "correct": true
       }
      ]
+    },
+    {
+     "round": 19,
+     "games": [
+      {
+       "no": 225,
+       "home": "Sheffield United",
+       "away": "West Ham United",
+       "hs": 1,
+       "as": 1,
+       "pick": "Sheffield United",
+       "confidence": 39,
+       "winner": "Draw",
+       "correct": false
+      }
+     ]
     }
    ],
    "relocks": [
@@ -44359,100 +44169,10 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "loggedAt": "2026-11-29T15:20:59.052Z",
       "status": "pending",
-      "closePrice": 1.72
+      "closePrice": 1.3
      }
     ],
     "predictions": [
-     {
-      "no": 217,
-      "home": 0.435,
-      "away": 0.306,
-      "draw": 0.259,
-      "xgHome": 1.571,
-      "xgAway": 1.281,
-      "ready": true
-     },
-     {
-      "no": 218,
-      "home": 0.4,
-      "away": 0.325,
-      "draw": 0.275,
-      "xgHome": 1.384,
-      "xgAway": 1.224,
-      "ready": true
-     },
-     {
-      "no": 222,
-      "home": 0.691,
-      "away": 0.122,
-      "draw": 0.187,
-      "xgHome": 2.295,
-      "xgAway": 0.865,
-      "ready": true
-     },
-     {
-      "no": 227,
-      "home": 0.374,
-      "away": 0.349,
-      "draw": 0.277,
-      "xgHome": 1.318,
-      "xgAway": 1.266,
-      "ready": true
-     },
-     {
-      "no": 220,
-      "home": 0.588,
-      "away": 0.2,
-      "draw": 0.211,
-      "xgHome": 2.17,
-      "xgAway": 1.208,
-      "ready": true
-     },
-     {
-      "no": 221,
-      "home": 0.294,
-      "away": 0.432,
-      "draw": 0.273,
-      "xgHome": 1.149,
-      "xgAway": 1.444,
-      "ready": true
-     },
-     {
-      "no": 223,
-      "home": 0.535,
-      "away": 0.213,
-      "draw": 0.251,
-      "xgHome": 1.702,
-      "xgAway": 0.989,
-      "ready": true
-     },
-     {
-      "no": 224,
-      "home": 0.345,
-      "away": 0.351,
-      "draw": 0.304,
-      "xgHome": 1.098,
-      "xgAway": 1.11,
-      "ready": true
-     },
-     {
-      "no": 226,
-      "home": 0.398,
-      "away": 0.322,
-      "draw": 0.28,
-      "xgHome": 1.344,
-      "xgAway": 1.183,
-      "ready": true
-     },
-     {
-      "no": 228,
-      "home": 0.429,
-      "away": 0.305,
-      "draw": 0.266,
-      "xgHome": 1.502,
-      "xgAway": 1.231,
-      "ready": true
-     },
      {
       "no": 219,
       "home": 0.502,
@@ -44472,11 +44192,11 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-04T21:45:36.088Z",
+    "updatedAt": "2026-12-05T15:25:55.148Z",
     "source": "early"
    },
    "seasonOver": false,
-   "lastKickoff": "2026-11-29T12:00:00.000Z"
+   "lastKickoff": "2026-12-04T20:00:00.000Z"
   },
   "epl": {
    "elo": {
@@ -46313,77 +46033,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-05T12:30:00.000Z",
+   "nextKickoff": "2026-12-05T17:30:00.000Z",
    "nextRoundNumber": 14,
    "teams": 23,
    "expectedStart": "mid-August 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 134,
-     "home": "Chelsea",
-     "away": "Liverpool",
-     "kickoff": "2026-12-05T12:30:00.000Z",
-     "homeProb": 0.297,
-     "drawProb": 0.273,
-     "awayProb": 0.43,
-     "winner": "Liverpool",
-     "confidence": 43,
-     "dcTeam": "Liverpool",
-     "dcProb": 0.703
-    },
-    {
-     "no": 131,
-     "home": "Bournemouth",
-     "away": "Hull",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.497,
-     "drawProb": 0.242,
-     "awayProb": 0.261,
-     "winner": "Bournemouth",
-     "confidence": 50,
-     "dcTeam": "Bournemouth",
-     "dcProb": 0.739
-    },
-    {
-     "no": 132,
-     "home": "Aston Villa",
-     "away": "Crystal Palace",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.626,
-     "drawProb": 0.189,
-     "awayProb": 0.185,
-     "winner": "Aston Villa",
-     "confidence": 63,
-     "dcTeam": "Aston Villa",
-     "dcProb": 0.815
-    },
-    {
-     "no": 136,
-     "home": "Leeds",
-     "away": "Ipswich",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.52,
-     "drawProb": 0.232,
-     "awayProb": 0.248,
-     "winner": "Leeds",
-     "confidence": 52,
-     "dcTeam": "Leeds",
-     "dcProb": 0.752
-    },
-    {
-     "no": 137,
-     "home": "Man Utd",
-     "away": "Coventry",
-     "kickoff": "2026-12-05T15:00:00.000Z",
-     "homeProb": 0.411,
-     "drawProb": 0.282,
-     "awayProb": 0.307,
-     "winner": "Man Utd",
-     "confidence": 41,
-     "dcTeam": "Man Utd",
-     "dcProb": 0.693
-    },
     {
      "no": 139,
      "home": "Nott'm Forest",
@@ -48680,51 +48335,6 @@
     ],
     "predictions": [
      {
-      "no": 134,
-      "home": 0.369,
-      "away": 0.383,
-      "draw": 0.248,
-      "xgHome": 1.553,
-      "xgAway": 1.585,
-      "ready": true
-     },
-     {
-      "no": 131,
-      "home": 0.496,
-      "away": 0.244,
-      "draw": 0.26,
-      "xgHome": 1.614,
-      "xgAway": 1.064,
-      "ready": true
-     },
-     {
-      "no": 132,
-      "home": 0.591,
-      "away": 0.19,
-      "draw": 0.219,
-      "xgHome": 2.051,
-      "xgAway": 1.088,
-      "ready": true
-     },
-     {
-      "no": 136,
-      "home": 0.562,
-      "away": 0.204,
-      "draw": 0.234,
-      "xgHome": 1.884,
-      "xgAway": 1.054,
-      "ready": true
-     },
-     {
-      "no": 137,
-      "home": 0.533,
-      "away": 0.243,
-      "draw": 0.224,
-      "xgHome": 2.024,
-      "xgAway": 1.318,
-      "ready": true
-     },
-     {
       "no": 139,
       "home": 0.312,
       "away": 0.406,
@@ -48738,8 +48348,8 @@
       "home": 0.347,
       "away": 0.392,
       "draw": 0.261,
-      "xgHome": 1.384,
-      "xgAway": 1.485,
+      "xgHome": 1.385,
+      "xgAway": 1.484,
       "ready": true
      },
      {
@@ -48779,7 +48389,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-04T21:45:37.259Z",
+    "updatedAt": "2026-12-05T15:25:56.678Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -52040,11 +51650,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-09T00:23:14.251Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-09T08:57:46.975Z",
    "source": "scheduled",
    "note": "betting-era refresh — RL World Cup early odds failed (HTTP 404); NBA odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -52336,6 +51941,11 @@
   },
   {
    "ts": "2026-12-04T21:45:37.682Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-05T15:25:57.059Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
