@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T15:27:55.395Z",
+ "updatedAt": "2026-12-06T21:35:07.747Z",
  "finished": true,
  "config": {
   "players": [
@@ -9351,7 +9351,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -1.7% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.95
+      "closePrice": 1.99
      }
     ],
     "slate": [
@@ -15979,15 +15979,6 @@
    ],
    "predictions": [
     {
-     "no": 1208,
-     "home": "Houston Rockets",
-     "away": "Phoenix Suns",
-     "kickoff": "2026-12-06T20:30:00.000Z",
-     "homeProb": 0.791,
-     "winner": "Houston Rockets",
-     "confidence": 79
-    },
-    {
      "no": 1209,
      "home": "Utah Jazz",
      "away": "Milwaukee Bucks",
@@ -16044,7 +16035,7 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-06T20:30:00.000Z",
+   "nextKickoff": "2026-12-06T22:00:00.000Z",
    "nextRoundNumber": 20261206,
    "seasonOver": false,
    "lastKickoff": "2026-12-06T03:00:00.000Z",
@@ -22245,7 +22236,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-06T15:27:55.129Z"
+    "updatedAt": "2026-12-06T21:35:07.378Z"
    }
   },
   "afl": {
@@ -31744,7 +31735,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "a 35% edge sits in the suspect 20–50% band — half conviction (backtests found it thin)",
       "status": "pending",
-      "closePrice": 2.11
+      "closePrice": 2.09
      }
     ],
     "slate": [
@@ -36428,111 +36419,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-06T18:00:00.000Z",
+   "nextKickoff": "2026-12-07T01:20:00.000Z",
    "nextRoundNumber": 13,
    "teams": 32,
    "expectedStart": "10 September 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 181,
-     "home": "Atlanta Falcons",
-     "away": "Detroit Lions",
-     "kickoff": "2026-12-06T18:00:00.000Z",
-     "homeProb": 0.384,
-     "winner": "Detroit Lions",
-     "confidence": 62
-    },
-    {
-     "no": 182,
-     "home": "Chicago Bears",
-     "away": "Jacksonville Jaguars",
-     "kickoff": "2026-12-06T18:00:00.000Z",
-     "homeProb": 0.613,
-     "winner": "Chicago Bears",
-     "confidence": 61
-    },
-    {
-     "no": 183,
-     "home": "Cleveland Browns",
-     "away": "Cincinnati Bengals",
-     "kickoff": "2026-12-06T18:00:00.000Z",
-     "homeProb": 0.475,
-     "winner": "Cincinnati Bengals",
-     "confidence": 52
-    },
-    {
-     "no": 184,
-     "home": "New Orleans Saints",
-     "away": "Green Bay Packers",
-     "kickoff": "2026-12-06T18:00:00.000Z",
-     "homeProb": 0.422,
-     "winner": "Green Bay Packers",
-     "confidence": 58
-    },
-    {
-     "no": 185,
-     "home": "New York Giants",
-     "away": "San Francisco 49ers",
-     "kickoff": "2026-12-06T18:00:00.000Z",
-     "homeProb": 0.337,
-     "winner": "San Francisco 49ers",
-     "confidence": 66
-    },
-    {
-     "no": 186,
-     "home": "Tampa Bay Buccaneers",
-     "away": "Los Angeles Chargers",
-     "kickoff": "2026-12-06T18:00:00.000Z",
-     "homeProb": 0.593,
-     "winner": "Tampa Bay Buccaneers",
-     "confidence": 59
-    },
-    {
-     "no": 187,
-     "home": "Tennessee Titans",
-     "away": "Washington Commanders",
-     "kickoff": "2026-12-06T18:00:00.000Z",
-     "homeProb": 0.364,
-     "winner": "Washington Commanders",
-     "confidence": 64
-    },
-    {
-     "no": 188,
-     "home": "Arizona Cardinals",
-     "away": "Philadelphia Eagles",
-     "kickoff": "2026-12-06T21:05:00.000Z",
-     "homeProb": 0.44,
-     "winner": "Philadelphia Eagles",
-     "confidence": 56
-    },
-    {
-     "no": 189,
-     "home": "Denver Broncos",
-     "away": "Miami Dolphins",
-     "kickoff": "2026-12-06T21:05:00.000Z",
-     "homeProb": 0.857,
-     "winner": "Denver Broncos",
-     "confidence": 86
-    },
-    {
-     "no": 190,
-     "home": "Minnesota Vikings",
-     "away": "Carolina Panthers",
-     "kickoff": "2026-12-06T21:25:00.000Z",
-     "homeProb": 0.665,
-     "winner": "Minnesota Vikings",
-     "confidence": 67
-    },
-    {
-     "no": 191,
-     "home": "New England Patriots",
-     "away": "Buffalo Bills",
-     "kickoff": "2026-12-06T21:25:00.000Z",
-     "homeProb": 0.474,
-     "winner": "Buffalo Bills",
-     "confidence": 53
-    },
     {
      "no": 192,
      "home": "Pittsburgh Steelers",
@@ -44712,7 +44604,7 @@
      },
      {
       "no": 229,
-      "home": 0.583,
+      "home": 0.582,
       "away": 0.183,
       "draw": 0.234,
       "xgHome": 1.861,
@@ -44760,7 +44652,7 @@
       "home": 0.62,
       "away": 0.176,
       "draw": 0.204,
-      "xgHome": 2.224,
+      "xgHome": 2.223,
       "xgAway": 1.116,
       "ready": true
      }
@@ -44774,7 +44666,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-06T15:27:53.938Z",
+    "updatedAt": "2026-12-06T21:35:06.077Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -46624,62 +46516,151 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-06T16:30:00.000Z",
-   "nextRoundNumber": 14,
+   "nextKickoff": "2026-12-12T15:00:00.000Z",
+   "nextRoundNumber": 15,
    "teams": 23,
    "expectedStart": "mid-August 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
     {
-     "no": 140,
-     "home": "Spurs",
-     "away": "Arsenal",
-     "kickoff": "2026-12-06T16:30:00.000Z",
-     "homeProb": 0.236,
-     "drawProb": 0.224,
-     "awayProb": 0.54,
+     "no": 145,
+     "home": "Fulham",
+     "away": "Brentford",
+     "kickoff": "2026-12-12T15:00:00.000Z",
+     "homeProb": 0.316,
+     "drawProb": 0.29,
+     "awayProb": 0.394,
+     "winner": "Brentford",
+     "confidence": 39,
+     "dcTeam": "Brentford",
+     "dcProb": 0.684
+    },
+    {
+     "no": 147,
+     "home": "Ipswich",
+     "away": "Newcastle",
+     "kickoff": "2026-12-12T15:00:00.000Z",
+     "homeProb": 0.319,
+     "drawProb": 0.295,
+     "awayProb": 0.386,
+     "winner": "Newcastle",
+     "confidence": 39,
+     "dcTeam": "Newcastle",
+     "dcProb": 0.681
+    },
+    {
+     "no": 148,
+     "home": "Liverpool",
+     "away": "Leeds",
+     "kickoff": "2026-12-12T15:00:00.000Z",
+     "homeProb": 0.418,
+     "drawProb": 0.278,
+     "awayProb": 0.304,
+     "winner": "Liverpool",
+     "confidence": 42,
+     "dcTeam": "Liverpool",
+     "dcProb": 0.696
+    },
+    {
+     "no": 149,
+     "home": "Man City",
+     "away": "Chelsea",
+     "kickoff": "2026-12-12T17:30:00.000Z",
+     "homeProb": 0.564,
+     "drawProb": 0.214,
+     "awayProb": 0.222,
+     "winner": "Man City",
+     "confidence": 56,
+     "dcTeam": "Man City",
+     "dcProb": 0.778
+    },
+    {
+     "no": 141,
+     "home": "Arsenal",
+     "away": "Bournemouth",
+     "kickoff": "2026-12-13T14:00:00.000Z",
+     "homeProb": 0.546,
+     "drawProb": 0.221,
+     "awayProb": 0.233,
      "winner": "Arsenal",
-     "confidence": 54,
+     "confidence": 55,
      "dcTeam": "Arsenal",
-     "dcProb": 0.764
+     "dcProb": 0.767
+    },
+    {
+     "no": 142,
+     "home": "Brighton",
+     "away": "Everton",
+     "kickoff": "2026-12-13T14:00:00.000Z",
+     "homeProb": 0.475,
+     "drawProb": 0.252,
+     "awayProb": 0.273,
+     "winner": "Brighton",
+     "confidence": 48,
+     "dcTeam": "Brighton",
+     "dcProb": 0.727
+    },
+    {
+     "no": 150,
+     "home": "Sunderland",
+     "away": "Nott'm Forest",
+     "kickoff": "2026-12-13T14:00:00.000Z",
+     "homeProb": 0.353,
+     "drawProb": 0.313,
+     "awayProb": 0.334,
+     "winner": "Sunderland",
+     "confidence": 35,
+     "dcTeam": "Sunderland",
+     "dcProb": 0.666
+    },
+    {
+     "no": 143,
+     "home": "Coventry",
+     "away": "Aston Villa",
+     "kickoff": "2026-12-13T16:30:00.000Z",
+     "homeProb": 0.313,
+     "drawProb": 0.288,
+     "awayProb": 0.399,
+     "winner": "Aston Villa",
+     "confidence": 40,
+     "dcTeam": "Aston Villa",
+     "dcProb": 0.687
+    },
+    {
+     "no": 144,
+     "home": "Crystal Palace",
+     "away": "Man Utd",
+     "kickoff": "2026-12-13T19:00:00.000Z",
+     "homeProb": 0.293,
+     "drawProb": 0.269,
+     "awayProb": 0.438,
+     "winner": "Man Utd",
+     "confidence": 44,
+     "dcTeam": "Man Utd",
+     "dcProb": 0.707
+    },
+    {
+     "no": 146,
+     "home": "Hull",
+     "away": "Spurs",
+     "kickoff": "2026-12-14T20:00:00.000Z",
+     "homeProb": 0.46,
+     "drawProb": 0.259,
+     "awayProb": 0.281,
+     "winner": "Hull",
+     "confidence": 46,
+     "dcTeam": "Hull",
+     "dcProb": 0.719
     }
    ],
    "earlyOdds": {
-    "round": 12,
-    "fetchedAt": "2026-11-24T01:25:43.828Z",
+    "round": 15,
+    "fetchedAt": "2026-12-06T21:35:06.785Z",
     "events": [
      {
-      "home_team": "Nottingham Forest",
-      "away_team": "Chelsea",
-      "commence_time": "2026-11-27T20:00:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Chelsea",
-            "price": 2.57
-           },
-           {
-            "name": "Nottingham Forest",
-            "price": 2.6
-           },
-           {
-            "name": "Draw",
-            "price": 3.41
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Manchester United",
+      "home_team": "Fulham",
       "away_team": "Brentford",
-      "commence_time": "2026-11-28T15:00:00Z",
+      "commence_time": "2026-12-12T15:00:00Z",
       "bookmakers": [
        {
         "markets": [
@@ -46688,43 +46669,15 @@
           "outcomes": [
            {
             "name": "Brentford",
-            "price": 3.24
+            "price": 2.41
            },
            {
-            "name": "Manchester United",
-            "price": 2.04
-           },
-           {
-            "name": "Draw",
-            "price": 3.7
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Leeds United",
-      "away_team": "Coventry City",
-      "commence_time": "2026-11-28T15:00:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Coventry City",
-            "price": 5.84
-           },
-           {
-            "name": "Leeds United",
-            "price": 1.51
+            "name": "Fulham",
+            "price": 2.74
            },
            {
             "name": "Draw",
-            "price": 4.32
+            "price": 3.46
            }
           ]
          }
@@ -46734,305 +46687,25 @@
      },
      {
       "home_team": "Ipswich Town",
-      "away_team": "Aston Villa",
-      "commence_time": "2026-11-28T17:30:00Z",
+      "away_team": "Newcastle United",
+      "commence_time": "2026-12-12T15:00:00Z",
       "bookmakers": [
        {
         "markets": [
          {
           "key": "h2h",
           "outcomes": [
-           {
-            "name": "Aston Villa",
-            "price": 1.93
-           },
            {
             "name": "Ipswich Town",
-            "price": 3.47
-           },
-           {
-            "name": "Draw",
-            "price": 3.81
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Everton",
-      "away_team": "Liverpool",
-      "commence_time": "2026-11-29T12:00:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Everton",
-            "price": 3.82
-           },
-           {
-            "name": "Liverpool",
-            "price": 1.88
-           },
-           {
-            "name": "Draw",
-            "price": 3.65
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Fulham",
-      "away_team": "Bournemouth",
-      "commence_time": "2026-11-29T14:05:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Bournemouth",
-            "price": 2.53
-           },
-           {
-            "name": "Fulham",
-            "price": 2.6
-           },
-           {
-            "name": "Draw",
-            "price": 3.47
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Brighton and Hove Albion",
-      "away_team": "Newcastle United",
-      "commence_time": "2026-11-29T14:05:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Brighton and Hove Albion",
-            "price": 1.53
+            "price": 3.16
            },
            {
             "name": "Newcastle United",
-            "price": 5.24
+            "price": 2.1
            },
            {
             "name": "Draw",
-            "price": 4.4
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Crystal Palace",
-      "away_team": "Hull City",
-      "commence_time": "2026-11-29T14:05:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Crystal Palace",
-            "price": 1.83
-           },
-           {
-            "name": "Hull City",
-            "price": 3.94
-           },
-           {
-            "name": "Draw",
-            "price": 3.74
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Sunderland",
-      "away_team": "Tottenham Hotspur",
-      "commence_time": "2026-11-29T14:05:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Sunderland",
-            "price": 3.43
-           },
-           {
-            "name": "Tottenham Hotspur",
-            "price": 2.09
-           },
-           {
-            "name": "Draw",
-            "price": 3.36
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Arsenal",
-      "away_team": "Manchester City",
-      "commence_time": "2026-11-29T16:30:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Arsenal",
-            "price": 1.94
-           },
-           {
-            "name": "Manchester City",
-            "price": 3.56
-           },
-           {
-            "name": "Draw",
-            "price": 3.64
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Coventry City",
-      "away_team": "Ipswich Town",
-      "commence_time": "2026-12-01T20:00:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Coventry City",
-            "price": 2.23
-           },
-           {
-            "name": "Ipswich Town",
-            "price": 2.9
-           },
-           {
-            "name": "Draw",
-            "price": 3.54
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Chelsea",
-      "away_team": "Crystal Palace",
-      "commence_time": "2026-12-02T19:30:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Chelsea",
-            "price": 1.62
-           },
-           {
-            "name": "Crystal Palace",
-            "price": 4.52
-           },
-           {
-            "name": "Draw",
-            "price": 4.25
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Hull City",
-      "away_team": "Nottingham Forest",
-      "commence_time": "2026-12-02T19:30:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Hull City",
-            "price": 3.87
-           },
-           {
-            "name": "Nottingham Forest",
-            "price": 1.89
-           },
-           {
-            "name": "Draw",
-            "price": 3.5
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Manchester City",
-      "away_team": "Leeds United",
-      "commence_time": "2026-12-02T19:30:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Leeds United",
-            "price": 5.18
-           },
-           {
-            "name": "Manchester City",
-            "price": 1.54
-           },
-           {
-            "name": "Draw",
-            "price": 4.3
+            "price": 3.63
            }
           ]
          }
@@ -47042,8 +46715,8 @@
      },
      {
       "home_team": "Liverpool",
-      "away_team": "Sunderland",
-      "commence_time": "2026-12-02T19:30:00Z",
+      "away_team": "Leeds United",
+      "commence_time": "2026-12-12T15:00:00Z",
       "bookmakers": [
        {
         "markets": [
@@ -47051,16 +46724,16 @@
           "key": "h2h",
           "outcomes": [
            {
-            "name": "Liverpool",
-            "price": 1.45
+            "name": "Leeds United",
+            "price": 4.16
            },
            {
-            "name": "Sunderland",
-            "price": 5.96
+            "name": "Liverpool",
+            "price": 1.79
            },
            {
             "name": "Draw",
-            "price": 4.46
+            "price": 3.75
            }
           ]
          }
@@ -47069,9 +46742,37 @@
       ]
      },
      {
-      "home_team": "Brentford",
-      "away_team": "Arsenal",
-      "commence_time": "2026-12-02T20:15:00Z",
+      "home_team": "Manchester City",
+      "away_team": "Chelsea",
+      "commence_time": "2026-12-12T17:30:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Chelsea",
+            "price": 5.26
+           },
+           {
+            "name": "Manchester City",
+            "price": 1.52
+           },
+           {
+            "name": "Draw",
+            "price": 4.58
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Arsenal",
+      "away_team": "Bournemouth",
+      "commence_time": "2026-12-13T14:00:00Z",
       "bookmakers": [
        {
         "markets": [
@@ -47080,15 +46781,15 @@
           "outcomes": [
            {
             "name": "Arsenal",
-            "price": 1.78
+            "price": 1.57
            },
            {
-            "name": "Brentford",
-            "price": 4.12
+            "name": "Bournemouth",
+            "price": 5.35
            },
            {
             "name": "Draw",
-            "price": 3.66
+            "price": 4.07
            }
           ]
          }
@@ -47097,9 +46798,65 @@
       ]
      },
      {
-      "home_team": "Aston Villa",
+      "home_team": "Brighton and Hove Albion",
       "away_team": "Everton",
-      "commence_time": "2026-12-02T20:15:00Z",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Brighton and Hove Albion",
+            "price": 1.64
+           },
+           {
+            "name": "Everton",
+            "price": 4.88
+           },
+           {
+            "name": "Draw",
+            "price": 3.97
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Sunderland",
+      "away_team": "Nottingham Forest",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Nottingham Forest",
+            "price": 2.34
+           },
+           {
+            "name": "Sunderland",
+            "price": 3.04
+           },
+           {
+            "name": "Draw",
+            "price": 3.19
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Coventry City",
+      "away_team": "Aston Villa",
+      "commence_time": "2026-12-13T16:30:00Z",
       "bookmakers": [
        {
         "markets": [
@@ -47108,67 +46865,11 @@
           "outcomes": [
            {
             "name": "Aston Villa",
-            "price": 1.97
+            "price": 1.92
            },
            {
-            "name": "Everton",
-            "price": 3.47
-           },
-           {
-            "name": "Draw",
-            "price": 3.59
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Bournemouth",
-      "away_team": "Brighton and Hove Albion",
-      "commence_time": "2026-12-02T20:15:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Bournemouth",
-            "price": 2.4
-           },
-           {
-            "name": "Brighton and Hove Albion",
-            "price": 2.67
-           },
-           {
-            "name": "Draw",
-            "price": 3.5
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "home_team": "Newcastle United",
-      "away_team": "Manchester United",
-      "commence_time": "2026-12-02T20:15:00Z",
-      "bookmakers": [
-       {
-        "markets": [
-         {
-          "key": "h2h",
-          "outcomes": [
-           {
-            "name": "Manchester United",
-            "price": 2.43
-           },
-           {
-            "name": "Newcastle United",
-            "price": 2.51
+            "name": "Coventry City",
+            "price": 3.57
            },
            {
             "name": "Draw",
@@ -47181,9 +46882,121 @@
       ]
      },
      {
-      "home_team": "Tottenham Hotspur",
+      "home_team": "Crystal Palace",
+      "away_team": "Manchester United",
+      "commence_time": "2026-12-13T19:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Crystal Palace",
+            "price": 3.2
+           },
+           {
+            "name": "Manchester United",
+            "price": 2.07
+           },
+           {
+            "name": "Draw",
+            "price": 3.69
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Hull City",
+      "away_team": "Tottenham Hotspur",
+      "commence_time": "2026-12-14T20:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Hull City",
+            "price": 4.35
+           },
+           {
+            "name": "Tottenham Hotspur",
+            "price": 1.74
+           },
+           {
+            "name": "Draw",
+            "price": 3.75
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Brentford",
+      "away_team": "Newcastle United",
+      "commence_time": "2026-12-19T12:30:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Brentford",
+            "price": 1.78
+           },
+           {
+            "name": "Newcastle United",
+            "price": 3.66
+           },
+           {
+            "name": "Draw",
+            "price": 3.79
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Bournemouth",
+      "away_team": "Coventry City",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Bournemouth",
+            "price": 1.42
+           },
+           {
+            "name": "Coventry City",
+            "price": 6.12
+           },
+           {
+            "name": "Draw",
+            "price": 4.43
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Leeds United",
       "away_team": "Fulham",
-      "commence_time": "2026-12-03T20:00:00Z",
+      "commence_time": "2026-12-19T15:00:00Z",
       "bookmakers": [
        {
         "markets": [
@@ -47192,15 +47005,211 @@
           "outcomes": [
            {
             "name": "Fulham",
-            "price": 3.99
+            "price": 4.1
            },
            {
-            "name": "Tottenham Hotspur",
-            "price": 1.82
+            "name": "Leeds United",
+            "price": 1.8
            },
            {
             "name": "Draw",
-            "price": 3.68
+            "price": 3.47
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Manchester City",
+      "away_team": "Hull City",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Hull City",
+            "price": 10.37
+           },
+           {
+            "name": "Manchester City",
+            "price": 1.2
+           },
+           {
+            "name": "Draw",
+            "price": 6.41
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Liverpool",
+      "away_team": "Tottenham Hotspur",
+      "commence_time": "2026-12-19T17:30:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Liverpool",
+            "price": 1.72
+           },
+           {
+            "name": "Tottenham Hotspur",
+            "price": 4
+           },
+           {
+            "name": "Draw",
+            "price": 3.96
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Brighton and Hove Albion",
+      "away_team": "Ipswich Town",
+      "commence_time": "2026-12-20T14:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Brighton and Hove Albion",
+            "price": 1.36
+           },
+           {
+            "name": "Ipswich Town",
+            "price": 6.98
+           },
+           {
+            "name": "Draw",
+            "price": 4.89
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Sunderland",
+      "away_team": "Crystal Palace",
+      "commence_time": "2026-12-20T14:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Crystal Palace",
+            "price": 3.2
+           },
+           {
+            "name": "Sunderland",
+            "price": 2.1
+           },
+           {
+            "name": "Draw",
+            "price": 3.36
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Nottingham Forest",
+      "away_team": "Everton",
+      "commence_time": "2026-12-20T14:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Everton",
+            "price": 3.31
+           },
+           {
+            "name": "Nottingham Forest",
+            "price": 2.07
+           },
+           {
+            "name": "Draw",
+            "price": 3.33
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Arsenal",
+      "away_team": "Manchester United",
+      "commence_time": "2026-12-20T16:30:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Arsenal",
+            "price": 1.43
+           },
+           {
+            "name": "Manchester United",
+            "price": 5.84
+           },
+           {
+            "name": "Draw",
+            "price": 4.49
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "home_team": "Chelsea",
+      "away_team": "Aston Villa",
+      "commence_time": "2026-12-21T20:00:00Z",
+      "bookmakers": [
+       {
+        "markets": [
+         {
+          "key": "h2h",
+          "outcomes": [
+           {
+            "name": "Aston Villa",
+            "price": 3.59
+           },
+           {
+            "name": "Chelsea",
+            "price": 1.84
+           },
+           {
+            "name": "Draw",
+            "price": 3.75
            }
           ]
          }
@@ -48923,12 +48932,93 @@
     ],
     "predictions": [
      {
-      "no": 140,
-      "home": 0.259,
-      "away": 0.446,
-      "draw": 0.295,
-      "xgHome": 0.927,
-      "xgAway": 1.306,
+      "no": 145,
+      "home": 0.358,
+      "away": 0.357,
+      "draw": 0.285,
+      "xgHome": 1.238,
+      "xgAway": 1.236,
+      "ready": true
+     },
+     {
+      "no": 147,
+      "home": 0.371,
+      "away": 0.38,
+      "draw": 0.249,
+      "xgHome": 1.54,
+      "xgAway": 1.562,
+      "ready": true
+     },
+     {
+      "no": 148,
+      "home": 0.498,
+      "away": 0.242,
+      "draw": 0.26,
+      "xgHome": 1.617,
+      "xgAway": 1.057,
+      "ready": true
+     },
+     {
+      "no": 149,
+      "home": 0.621,
+      "away": 0.177,
+      "draw": 0.203,
+      "xgHome": 2.254,
+      "xgAway": 1.139,
+      "ready": true
+     },
+     {
+      "no": 141,
+      "home": 0.549,
+      "away": 0.194,
+      "draw": 0.258,
+      "xgHome": 1.639,
+      "xgAway": 0.873,
+      "ready": true
+     },
+     {
+      "no": 142,
+      "home": 0.563,
+      "away": 0.19,
+      "draw": 0.247,
+      "xgHome": 1.732,
+      "xgAway": 0.909,
+      "ready": true
+     },
+     {
+      "no": 150,
+      "home": 0.341,
+      "away": 0.361,
+      "draw": 0.298,
+      "xgHome": 1.121,
+      "xgAway": 1.164,
+      "ready": true
+     },
+     {
+      "no": 143,
+      "home": 0.371,
+      "away": 0.374,
+      "draw": 0.255,
+      "xgHome": 1.491,
+      "xgAway": 1.496,
+      "ready": true
+     },
+     {
+      "no": 144,
+      "home": 0.328,
+      "away": 0.433,
+      "draw": 0.239,
+      "xgHome": 1.513,
+      "xgAway": 1.763,
+      "ready": true
+     },
+     {
+      "no": 146,
+      "home": 0.416,
+      "away": 0.298,
+      "draw": 0.285,
+      "xgHome": 1.334,
+      "xgAway": 1.09,
       "ready": true
      }
     ],
@@ -48941,8 +49031,8 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-06T15:27:55.129Z",
-    "source": "lock"
+    "updatedAt": "2026-12-06T21:35:07.376Z",
+    "source": "early"
    },
    "seasonOver": false,
    "lastKickoff": "2026-12-05T20:00:00.000Z"
@@ -52202,11 +52292,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-10T09:04:31.561Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — RL World Cup early odds failed (HTTP 404); NBA odds fetched; NFL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-10T20:40:22.118Z",
    "source": "scheduled",
    "note": "betting-era refresh — RL World Cup early odds failed (HTTP 404); NBA odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -52500,6 +52585,11 @@
    "ts": "2026-12-06T15:27:55.395Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; NFL odds fetched (closing); EFL Championship odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-06T21:35:07.747Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched (closing); NFL odds fetched (closing); EPL early odds banked (steam baseline); MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
