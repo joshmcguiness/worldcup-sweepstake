@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T13:05:04.559Z",
+ "updatedAt": "2026-12-16T21:59:33.618Z",
  "finished": true,
  "config": {
   "players": [
@@ -8969,7 +8969,7 @@
     "Los Angeles Lakers": 1639.1,
     "Golden State Warriors": 1483.6,
     "New York Knicks": 1553,
-    "Cleveland Cavaliers": 1445.1,
+    "Cleveland Cavaliers": 1440.6,
     "Charlotte Hornets": 1440.3,
     "Brooklyn Nets": 1383.2,
     "Orlando Magic": 1566.2,
@@ -8987,13 +8987,13 @@
     "Utah Jazz": 1347.3,
     "LA Clippers": 1403.8,
     "Dallas Mavericks": 1505.1,
-    "San Antonio Spurs": 1703.7,
+    "San Antonio Spurs": 1708.2,
     "Phoenix Suns": 1478.9,
     "Sacramento Kings": 1260.2,
-    "Portland Trail Blazers": 1551.2,
+    "Portland Trail Blazers": 1533.3,
     "Minnesota Timberwolves": 1630.1,
     "Indiana Pacers": 1448.2,
-    "Denver Nuggets": 1540.4
+    "Denver Nuggets": 1558.3
    },
    "rated": [
     1,
@@ -9376,220 +9376,342 @@
     354,
     355,
     356,
-    357
+    357,
+    358,
+    359
    ],
-   "eloGames": 381,
+   "eloGames": 383,
    "bootstrappedFrom": "nba-2025",
    "book": {
-    "round": 20261215,
+    "round": 20261216,
     "bets": [
      {
-      "id": "nba-r20261215-358",
-      "round": 20261215,
-      "no": 358,
-      "team": "San Antonio Spurs",
+      "id": "nba-r20261216-364",
+      "round": 20261216,
+      "no": 364,
+      "team": "Orlando Magic",
       "opp": "Cleveland Cavaliers",
-      "home": false,
-      "kickoff": "2026-12-16T01:00:00.000Z",
-      "prob": 0.758,
-      "price": 1.44,
-      "edge": 0.092,
-      "stake": 50,
-      "payoutOdds": 1.44,
-      "name": "San Antonio Spurs Value Call",
-      "selection": "San Antonio Spurs to beat Cleveland Cavaliers (away)",
-      "comment": "Elo's #2 side, conceding 106.3 a game, against Cleveland Cavaliers, who've lost 4 of their last 5. The market prices this 69%; the ratings say 76%. At $1.44, a 9% edge.",
+      "home": true,
+      "kickoff": "2026-12-17T00:00:00.000Z",
+      "prob": 0.744,
+      "price": 1.71,
+      "edge": 0.272,
+      "stake": 25,
+      "payoutOdds": 1.71,
+      "name": "Orlando Magic Value Call",
+      "selection": "Orlando Magic to beat Cleveland Cavaliers",
+      "comment": "The model's boldest call: Orlando Magic beat Cleveland Cavaliers by 13 in Round 20261206, yet the market rates them just 58%. Elo says 74%. At $1.71 that's a 27% edge — real value, or the market knows something Elo can't.",
       "edgeCause": "model-signal",
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
-      "warning": "rolling 20-bet CLV is -1.4% — half stakes until it beats the close again",
+      "warning": "a 27% edge sits in the suspect 20–50% band — half conviction (backtests found it thin) · rolling 20-bet CLV is -0.6% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.44
+      "closePrice": 1.71
      },
      {
-      "id": "nba-r20261215-359",
-      "round": 20261215,
-      "no": 359,
-      "team": "Portland Trail Blazers",
-      "opp": "Denver Nuggets",
+      "id": "nba-r20261216-362",
+      "round": 20261216,
+      "no": 362,
+      "team": "Detroit Pistons",
+      "opp": "Phoenix Suns",
       "home": true,
-      "kickoff": "2026-12-16T04:00:00.000Z",
-      "prob": 0.601,
-      "price": 2.07,
-      "edge": 0.244,
-      "stake": 25,
-      "payoutOdds": 2.07,
-      "name": "Portland Trail Blazers Value Call",
-      "selection": "Portland Trail Blazers to beat Denver Nuggets",
-      "comment": "Elo's #11 side, conceding 110.6 a game, against Denver Nuggets, who've lost 3 of their last 5. The market prices this 48%; the ratings say 60%. At $2.07, a 24% edge.",
+      "kickoff": "2026-12-17T00:00:00.000Z",
+      "prob": 0.745,
+      "price": 1.48,
+      "edge": 0.103,
+      "stake": 50,
+      "payoutOdds": 1.48,
+      "name": "Detroit Pistons Value Call",
+      "selection": "Detroit Pistons to beat Phoenix Suns",
+      "comment": "Elo's #6 side, conceding 106.3 a game, against Phoenix Suns, who've lost 3 of their last 5. The market prices this 68%; the ratings say 75%. At $1.48, a 10% edge.",
       "edgeCause": "model-signal",
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
-      "warning": "a 24% edge sits in the suspect 20–50% band — half conviction (backtests found it thin) · rolling 20-bet CLV is -1.4% — half stakes until it beats the close again",
+      "warning": "rolling 20-bet CLV is -0.6% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 2.07
+      "closePrice": 1.48
+     },
+     {
+      "id": "nba-r20261216-367",
+      "round": 20261216,
+      "no": 367,
+      "team": "Chicago Bulls",
+      "opp": "Utah Jazz",
+      "home": true,
+      "kickoff": "2026-12-17T01:00:00.000Z",
+      "prob": 0.678,
+      "price": 1.92,
+      "edge": 0.302,
+      "stake": 25,
+      "payoutOdds": 1.92,
+      "name": "Chicago Bulls Value Call",
+      "selection": "Chicago Bulls to beat Utah Jazz",
+      "comment": "The model's boldest call: Chicago Bulls have won 2 of their last 5 while Utah Jazz lost 3 of 5, yet the market rates them just 52%. Elo says 68%. At $1.92 that's a 30% edge — real value, or the market knows something Elo can't.",
+      "edgeCause": "model-signal",
+      "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
+      "warning": "a 30% edge sits in the suspect 20–50% band — half conviction (backtests found it thin) · rolling 20-bet CLV is -0.6% — half stakes until it beats the close again",
+      "status": "pending",
+      "closePrice": 1.92
      }
     ],
     "slate": [
      {
-      "no": 358,
-      "home": "Cleveland Cavaliers",
-      "away": "San Antonio Spurs",
-      "kickoff": "2026-12-16T01:00:00.000Z",
-      "homeProb": 0.242,
-      "awayProb": 0.758,
-      "marketProb": 0.336,
-      "homePrice": 2.85,
-      "awayPrice": 1.44,
-      "homeEdge": -0.31,
-      "awayEdge": 0.092,
-      "bestTeam": "San Antonio Spurs",
-      "bestEdge": 0.092,
+      "no": 360,
+      "home": "Boston Celtics",
+      "away": "Washington Wizards",
+      "kickoff": "2026-12-17T00:00:00.000Z",
+      "homeProb": 0.929,
+      "awayProb": 0.071,
+      "marketProb": 0.813,
+      "homePrice": 1.18,
+      "awayPrice": 5.12,
+      "homeEdge": 0.096,
+      "awayEdge": -0.636,
+      "bestTeam": "Boston Celtics",
+      "bestEdge": 0.096,
+      "edgeCause": "model-signal",
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 361,
+      "home": "Charlotte Hornets",
+      "away": "LA Clippers",
+      "kickoff": "2026-12-17T00:00:00.000Z",
+      "homeProb": 0.635,
+      "awayProb": 0.365,
+      "marketProb": null,
+      "homePrice": null,
+      "awayPrice": null,
+      "homeEdge": null,
+      "awayEdge": null,
+      "bestTeam": "Charlotte Hornets",
+      "bestEdge": null,
+      "edgeCause": null,
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 362,
+      "home": "Detroit Pistons",
+      "away": "Phoenix Suns",
+      "kickoff": "2026-12-17T00:00:00.000Z",
+      "homeProb": 0.745,
+      "awayProb": 0.255,
+      "marketProb": 0.647,
+      "homePrice": 1.48,
+      "awayPrice": 2.71,
+      "homeEdge": 0.103,
+      "awayEdge": -0.309,
+      "bestTeam": "Detroit Pistons",
+      "bestEdge": 0.103,
       "edgeCause": "model-signal",
       "value": true,
       "picked": true,
       "warning": null
      },
      {
-      "no": 359,
-      "home": "Portland Trail Blazers",
-      "away": "Denver Nuggets",
-      "kickoff": "2026-12-16T04:00:00.000Z",
-      "homeProb": 0.601,
-      "awayProb": 0.399,
-      "marketProb": 0.462,
-      "homePrice": 2.07,
-      "awayPrice": 1.78,
-      "homeEdge": 0.244,
-      "awayEdge": -0.29,
-      "bestTeam": "Portland Trail Blazers",
-      "bestEdge": 0.244,
+      "no": 363,
+      "home": "Indiana Pacers",
+      "away": "Golden State Warriors",
+      "kickoff": "2026-12-17T00:00:00.000Z",
+      "homeProb": 0.535,
+      "awayProb": 0.465,
+      "marketProb": 0.656,
+      "homePrice": 1.46,
+      "awayPrice": 2.78,
+      "homeEdge": -0.219,
+      "awayEdge": 0.293,
+      "bestTeam": "Golden State Warriors",
+      "bestEdge": 0.293,
+      "edgeCause": "model-signal",
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 364,
+      "home": "Orlando Magic",
+      "away": "Cleveland Cavaliers",
+      "kickoff": "2026-12-17T00:00:00.000Z",
+      "homeProb": 0.744,
+      "awayProb": 0.256,
+      "marketProb": 0.56,
+      "homePrice": 1.71,
+      "awayPrice": 2.18,
+      "homeEdge": 0.272,
+      "awayEdge": -0.442,
+      "bestTeam": "Orlando Magic",
+      "bestEdge": 0.272,
       "edgeCause": "model-signal",
       "value": true,
       "picked": true,
+      "warning": null
+     },
+     {
+      "no": 365,
+      "home": "Brooklyn Nets",
+      "away": "Dallas Mavericks",
+      "kickoff": "2026-12-17T00:30:00.000Z",
+      "homeProb": 0.412,
+      "awayProb": 0.588,
+      "marketProb": 0.377,
+      "homePrice": 2.55,
+      "awayPrice": 1.54,
+      "homeEdge": 0.051,
+      "awayEdge": -0.094,
+      "bestTeam": "Brooklyn Nets",
+      "bestEdge": 0.051,
+      "edgeCause": "model-signal",
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 366,
+      "home": "Toronto Raptors",
+      "away": "San Antonio Spurs",
+      "kickoff": "2026-12-17T00:30:00.000Z",
+      "homeProb": 0.258,
+      "awayProb": 0.742,
+      "marketProb": 0.607,
+      "homePrice": 1.58,
+      "awayPrice": 2.44,
+      "homeEdge": -0.592,
+      "awayEdge": 0.81,
+      "bestTeam": "San Antonio Spurs",
+      "bestEdge": 0.81,
+      "edgeCause": "implausible",
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 367,
+      "home": "Chicago Bulls",
+      "away": "Utah Jazz",
+      "kickoff": "2026-12-17T01:00:00.000Z",
+      "homeProb": 0.678,
+      "awayProb": 0.322,
+      "marketProb": 0.499,
+      "homePrice": 1.92,
+      "awayPrice": 1.91,
+      "homeEdge": 0.302,
+      "awayEdge": -0.385,
+      "bestTeam": "Chicago Bulls",
+      "bestEdge": 0.302,
+      "edgeCause": "model-signal",
+      "value": true,
+      "picked": true,
+      "warning": null
+     },
+     {
+      "no": 368,
+      "home": "Memphis Grizzlies",
+      "away": "Miami Heat",
+      "kickoff": "2026-12-17T01:00:00.000Z",
+      "homeProb": 0.493,
+      "awayProb": 0.507,
+      "marketProb": 0.471,
+      "homePrice": 2.03,
+      "awayPrice": 1.81,
+      "homeEdge": 0.001,
+      "awayEdge": -0.082,
+      "bestTeam": "Memphis Grizzlies",
+      "bestEdge": 0.001,
+      "edgeCause": "vig-artifact",
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 369,
+      "home": "New Orleans Pelicans",
+      "away": "New York Knicks",
+      "kickoff": "2026-12-17T01:00:00.000Z",
+      "homeProb": 0.323,
+      "awayProb": 0.677,
+      "marketProb": 0.321,
+      "homePrice": 2.98,
+      "awayPrice": 1.41,
+      "homeEdge": -0.037,
+      "awayEdge": -0.045,
+      "bestTeam": "New Orleans Pelicans",
+      "bestEdge": -0.037,
+      "edgeCause": "vig-artifact",
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 370,
+      "home": "Oklahoma City Thunder",
+      "away": "Sacramento Kings",
+      "kickoff": "2026-12-17T01:00:00.000Z",
+      "homeProb": 0.882,
+      "awayProb": 0.118,
+      "marketProb": 0.839,
+      "homePrice": 1.14,
+      "awayPrice": 5.95,
+      "homeEdge": 0.005,
+      "awayEdge": -0.298,
+      "bestTeam": "Oklahoma City Thunder",
+      "bestEdge": 0.005,
+      "edgeCause": "vig-artifact",
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 371,
+      "home": "Houston Rockets",
+      "away": "Milwaukee Bucks",
+      "kickoff": "2026-12-17T01:30:00.000Z",
+      "homeProb": 0.898,
+      "awayProb": 0.102,
+      "marketProb": 0.87,
+      "homePrice": 1.1,
+      "awayPrice": 7.33,
+      "homeEdge": -0.012,
+      "awayEdge": -0.252,
+      "bestTeam": "Houston Rockets",
+      "bestEdge": -0.012,
+      "edgeCause": "vig-artifact",
+      "value": false,
+      "picked": false,
+      "warning": null
+     },
+     {
+      "no": 372,
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers",
+      "kickoff": "2026-12-17T02:30:00.000Z",
+      "homeProb": 0.573,
+      "awayProb": 0.427,
+      "marketProb": 0.578,
+      "homePrice": 1.66,
+      "awayPrice": 2.27,
+      "homeEdge": -0.049,
+      "awayEdge": -0.031,
+      "bestTeam": "Los Angeles Lakers",
+      "bestEdge": -0.031,
+      "edgeCause": "vig-artifact",
+      "value": false,
+      "picked": false,
       "warning": null
      }
     ],
     "diagnostics": {
      "byCause": {
-      "model-signal": 2
+      "model-signal": 3
      },
-     "rejectedByCause": {}
+     "rejectedByCause": {
+      "implausible": 1
+     }
     },
-    "generatedAt": "2026-12-15T21:04:30.316Z"
+    "generatedAt": "2026-12-16T21:59:12.855Z"
    },
    "history": [
-    {
-     "round": 20261101,
-     "bets": [
-      {
-       "id": "nba-r20261101-90",
-       "round": 20261101,
-       "no": 90,
-       "team": "Indiana Pacers",
-       "opp": "Brooklyn Nets",
-       "home": true,
-       "kickoff": "2026-11-01T22:00:00.000Z",
-       "prob": 0.664,
-       "price": 1.6,
-       "edge": 0.062,
-       "stake": 100,
-       "payoutOdds": 1.6,
-       "name": "Indiana Pacers Value Call",
-       "selection": "Indiana Pacers to beat Brooklyn Nets",
-       "comment": "Elo's #25 side, conceding 119.8 a game, against Brooklyn Nets, who've lost 5 of their last 5. The market prices this 63%; the ratings say 66%. At $1.60, a 6% edge.",
-       "edgeCause": "lineup",
-       "causeNote": "NBA opening fortnight — ratings are last season’s; rosters have churned: rep call-ups may strip either squad and Elo can't see it — edge held to a doubled 6% bar",
-       "warning": "NBA opening fortnight — ratings are last season’s; rosters have churned: rep call-ups may strip either squad and Elo can't see it — edge held to a doubled 6% bar",
-       "status": "lost",
-       "closePrice": 1.59,
-       "finalScore": "Indiana Pacers 90–98 Brooklyn Nets"
-      }
-     ],
-     "slate": [
-      {
-       "no": 89,
-       "home": "Orlando Magic",
-       "away": "Boston Celtics",
-       "kickoff": "2026-11-01T20:30:00.000Z",
-       "homeProb": 0.394,
-       "awayProb": 0.606,
-       "marketProb": 0.316,
-       "homePrice": 3.03,
-       "awayPrice": 1.4,
-       "homeEdge": 0.194,
-       "awayEdge": -0.152,
-       "bestTeam": "Orlando Magic",
-       "bestEdge": 0.194,
-       "edgeCause": "lineup",
-       "value": false,
-       "picked": false,
-       "warning": "NBA opening fortnight — ratings are last season’s; rosters have churned"
-      },
-      {
-       "no": 90,
-       "home": "Indiana Pacers",
-       "away": "Brooklyn Nets",
-       "kickoff": "2026-11-01T22:00:00.000Z",
-       "homeProb": 0.664,
-       "awayProb": 0.336,
-       "marketProb": 0.598,
-       "homePrice": 1.6,
-       "awayPrice": 2.38,
-       "homeEdge": 0.062,
-       "awayEdge": -0.2,
-       "bestTeam": "Indiana Pacers",
-       "bestEdge": 0.062,
-       "edgeCause": "lineup",
-       "value": true,
-       "picked": true,
-       "warning": "NBA opening fortnight — ratings are last season’s; rosters have churned"
-      },
-      {
-       "no": 91,
-       "home": "Golden State Warriors",
-       "away": "LA Clippers",
-       "kickoff": "2026-11-02T01:30:00.000Z",
-       "homeProb": 0.562,
-       "awayProb": 0.438,
-       "marketProb": null,
-       "homePrice": null,
-       "awayPrice": null,
-       "homeEdge": null,
-       "awayEdge": null,
-       "bestTeam": "Golden State Warriors",
-       "bestEdge": null,
-       "edgeCause": null,
-       "value": false,
-       "picked": false,
-       "warning": "NBA opening fortnight — ratings are last season’s; rosters have churned"
-      },
-      {
-       "no": 92,
-       "home": "Los Angeles Lakers",
-       "away": "Toronto Raptors",
-       "kickoff": "2026-11-02T02:00:00.000Z",
-       "homeProb": 0.655,
-       "awayProb": 0.345,
-       "marketProb": 0.626,
-       "homePrice": 1.53,
-       "awayPrice": 2.56,
-       "homeEdge": 0.002,
-       "awayEdge": -0.117,
-       "bestTeam": "Los Angeles Lakers",
-       "bestEdge": 0.002,
-       "edgeCause": "lineup",
-       "value": false,
-       "picked": false,
-       "warning": "NBA opening fortnight — ratings are last season’s; rosters have churned"
-      }
-     ],
-     "diagnostics": {
-      "byCause": {
-       "lineup": 1
-      },
-      "rejectedByCause": {}
-     },
-     "generatedAt": "2026-11-01T12:58:46.265Z"
-    },
     {
      "round": 20261102,
      "bets": [
@@ -15702,6 +15824,104 @@
       "rejectedByCause": {}
      },
      "generatedAt": "2026-12-14T16:43:44.508Z"
+    },
+    {
+     "round": 20261215,
+     "bets": [
+      {
+       "id": "nba-r20261215-358",
+       "round": 20261215,
+       "no": 358,
+       "team": "San Antonio Spurs",
+       "opp": "Cleveland Cavaliers",
+       "home": false,
+       "kickoff": "2026-12-16T01:00:00.000Z",
+       "prob": 0.758,
+       "price": 1.44,
+       "edge": 0.092,
+       "stake": 50,
+       "payoutOdds": 1.44,
+       "name": "San Antonio Spurs Value Call",
+       "selection": "San Antonio Spurs to beat Cleveland Cavaliers (away)",
+       "comment": "Elo's #2 side, conceding 106.3 a game, against Cleveland Cavaliers, who've lost 4 of their last 5. The market prices this 69%; the ratings say 76%. At $1.44, a 9% edge.",
+       "edgeCause": "model-signal",
+       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
+       "warning": "rolling 20-bet CLV is -1.4% — half stakes until it beats the close again",
+       "status": "won",
+       "closePrice": 1.44,
+       "finalScore": "Cleveland Cavaliers 113–117 San Antonio Spurs"
+      },
+      {
+       "id": "nba-r20261215-359",
+       "round": 20261215,
+       "no": 359,
+       "team": "Portland Trail Blazers",
+       "opp": "Denver Nuggets",
+       "home": true,
+       "kickoff": "2026-12-16T04:00:00.000Z",
+       "prob": 0.601,
+       "price": 2.07,
+       "edge": 0.244,
+       "stake": 25,
+       "payoutOdds": 2.07,
+       "name": "Portland Trail Blazers Value Call",
+       "selection": "Portland Trail Blazers to beat Denver Nuggets",
+       "comment": "Elo's #11 side, conceding 110.6 a game, against Denver Nuggets, who've lost 3 of their last 5. The market prices this 48%; the ratings say 60%. At $2.07, a 24% edge.",
+       "edgeCause": "model-signal",
+       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
+       "warning": "a 24% edge sits in the suspect 20–50% band — half conviction (backtests found it thin) · rolling 20-bet CLV is -1.4% — half stakes until it beats the close again",
+       "status": "lost",
+       "closePrice": 2.07,
+       "finalScore": "Portland Trail Blazers 111–120 Denver Nuggets"
+      }
+     ],
+     "slate": [
+      {
+       "no": 358,
+       "home": "Cleveland Cavaliers",
+       "away": "San Antonio Spurs",
+       "kickoff": "2026-12-16T01:00:00.000Z",
+       "homeProb": 0.242,
+       "awayProb": 0.758,
+       "marketProb": 0.336,
+       "homePrice": 2.85,
+       "awayPrice": 1.44,
+       "homeEdge": -0.31,
+       "awayEdge": 0.092,
+       "bestTeam": "San Antonio Spurs",
+       "bestEdge": 0.092,
+       "edgeCause": "model-signal",
+       "value": true,
+       "picked": true,
+       "warning": null
+      },
+      {
+       "no": 359,
+       "home": "Portland Trail Blazers",
+       "away": "Denver Nuggets",
+       "kickoff": "2026-12-16T04:00:00.000Z",
+       "homeProb": 0.601,
+       "awayProb": 0.399,
+       "marketProb": 0.462,
+       "homePrice": 2.07,
+       "awayPrice": 1.78,
+       "homeEdge": 0.244,
+       "awayEdge": -0.29,
+       "bestTeam": "Portland Trail Blazers",
+       "bestEdge": 0.244,
+       "edgeCause": "model-signal",
+       "value": true,
+       "picked": true,
+       "warning": null
+      }
+     ],
+     "diagnostics": {
+      "byCause": {
+       "model-signal": 2
+      },
+      "rejectedByCause": {}
+     },
+     "generatedAt": "2026-12-15T21:04:30.316Z"
     }
    ],
    "predictions": [
@@ -15746,7 +15966,7 @@
      "home": "Orlando Magic",
      "away": "Cleveland Cavaliers",
      "kickoff": "2026-12-17T00:00:00.000Z",
-     "homeProb": 0.739,
+     "homeProb": 0.744,
      "winner": "Orlando Magic",
      "confidence": 74
     },
@@ -15764,7 +15984,7 @@
      "home": "Toronto Raptors",
      "away": "San Antonio Spurs",
      "kickoff": "2026-12-17T00:30:00.000Z",
-     "homeProb": 0.263,
+     "homeProb": 0.258,
      "winner": "San Antonio Spurs",
      "confidence": 74
     },
@@ -15828,11 +16048,11 @@
    "nextKickoff": "2026-12-17T00:00:00.000Z",
    "nextRoundNumber": 20261216,
    "seasonOver": false,
-   "lastKickoff": "2026-12-15T03:00:00.000Z",
+   "lastKickoff": "2026-12-16T04:00:00.000Z",
    "teams": 30,
    "pickRecord": {
-    "correct": 244,
-    "graded": 381,
+    "correct": 245,
+    "graded": 383,
     "pct": 64,
     "bands": [
      {
@@ -15843,233 +16063,52 @@
      },
      {
       "label": "55–65%",
-      "n": 98,
+      "n": 99,
       "correct": 61,
       "pct": 62
      },
      {
       "label": "65%+",
-      "n": 245,
-      "correct": 165,
+      "n": 246,
+      "correct": 166,
       "pct": 67
      }
     ],
     "recent": {
      "rounds": 5,
-     "correct": 23,
-     "graded": 39,
-     "pct": 59
+     "correct": 19,
+     "graded": 28,
+     "pct": 67.9
     }
    },
    "lastRound": {
-    "round": 20261214,
+    "round": 20261215,
     "games": [
      {
-      "no": 347,
-      "home": "Charlotte Hornets",
-      "away": "Toronto Raptors",
-      "hs": 110,
-      "as": 99,
-      "pick": "Charlotte Hornets",
-      "confidence": 51,
-      "winner": "Charlotte Hornets",
+      "no": 358,
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "hs": 113,
+      "as": 117,
+      "pick": "San Antonio Spurs",
+      "confidence": 76,
+      "winner": "San Antonio Spurs",
       "correct": true
      },
      {
-      "no": 348,
-      "home": "Detroit Pistons",
-      "away": "Brooklyn Nets",
-      "hs": 106,
-      "as": 108,
-      "pick": "Detroit Pistons",
-      "confidence": 86,
-      "winner": "Brooklyn Nets",
-      "correct": false
-     },
-     {
-      "no": 349,
-      "home": "Orlando Magic",
-      "away": "Philadelphia 76ers",
-      "hs": 133,
-      "as": 101,
-      "pick": "Orlando Magic",
-      "confidence": 59,
-      "winner": "Orlando Magic",
-      "correct": true
-     },
-     {
-      "no": 350,
-      "home": "Boston Celtics",
-      "away": "Washington Wizards",
-      "hs": 134,
-      "as": 103,
-      "pick": "Boston Celtics",
-      "confidence": 93,
-      "winner": "Boston Celtics",
-      "correct": true
-     },
-     {
-      "no": 351,
-      "home": "Chicago Bulls",
-      "away": "Miami Heat",
-      "hs": 120,
-      "as": 125,
-      "pick": "Miami Heat",
-      "confidence": 65,
-      "winner": "Miami Heat",
-      "correct": true
-     },
-     {
-      "no": 352,
-      "home": "Dallas Mavericks",
-      "away": "Milwaukee Bucks",
-      "hs": 119,
-      "as": 104,
-      "pick": "Dallas Mavericks",
-      "confidence": 79,
-      "winner": "Dallas Mavericks",
-      "correct": true
-     },
-     {
-      "no": 353,
-      "home": "Memphis Grizzlies",
-      "away": "Golden State Warriors",
-      "hs": 135,
-      "as": 129,
-      "pick": "Memphis Grizzlies",
-      "confidence": 63,
-      "winner": "Memphis Grizzlies",
-      "correct": true
-     },
-     {
-      "no": 354,
-      "home": "Houston Rockets",
-      "away": "New York Knicks",
-      "hs": 107,
-      "as": 113,
-      "pick": "Houston Rockets",
-      "confidence": 74,
-      "winner": "New York Knicks",
-      "correct": false
-     },
-     {
-      "no": 355,
-      "home": "Phoenix Suns",
-      "away": "Atlanta Hawks",
-      "hs": 124,
-      "as": 106,
-      "pick": "Atlanta Hawks",
-      "confidence": 60,
-      "winner": "Phoenix Suns",
-      "correct": false
-     },
-     {
-      "no": 356,
-      "home": "Utah Jazz",
-      "away": "Minnesota Timberwolves",
-      "hs": 115,
-      "as": 119,
-      "pick": "Minnesota Timberwolves",
-      "confidence": 77,
-      "winner": "Minnesota Timberwolves",
-      "correct": true
-     },
-     {
-      "no": 357,
-      "home": "Los Angeles Lakers",
-      "away": "New Orleans Pelicans",
+      "no": 359,
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
       "hs": 111,
-      "as": 103,
-      "pick": "Los Angeles Lakers",
-      "confidence": 87,
-      "winner": "Los Angeles Lakers",
-      "correct": true
+      "as": 120,
+      "pick": "Portland Trail Blazers",
+      "confidence": 60,
+      "winner": "Denver Nuggets",
+      "correct": false
      }
     ]
    },
    "reviews": [
-    {
-     "round": 20261130,
-     "games": [
-      {
-       "no": 297,
-       "home": "Charlotte Hornets",
-       "away": "Washington Wizards",
-       "hs": 115,
-       "as": 103,
-       "pick": "Charlotte Hornets",
-       "confidence": 71,
-       "winner": "Charlotte Hornets",
-       "correct": true
-      },
-      {
-       "no": 298,
-       "home": "Detroit Pistons",
-       "away": "Denver Nuggets",
-       "hs": 112,
-       "as": 99,
-       "pick": "Detroit Pistons",
-       "confidence": 66,
-       "winner": "Detroit Pistons",
-       "correct": true
-      },
-      {
-       "no": 299,
-       "home": "Brooklyn Nets",
-       "away": "Oklahoma City Thunder",
-       "hs": 101,
-       "as": 109,
-       "pick": "Oklahoma City Thunder",
-       "confidence": 73,
-       "winner": "Oklahoma City Thunder",
-       "correct": true
-      },
-      {
-       "no": 300,
-       "home": "Houston Rockets",
-       "away": "Los Angeles Lakers",
-       "hs": 110,
-       "as": 105,
-       "pick": "Houston Rockets",
-       "confidence": 60,
-       "winner": "Houston Rockets",
-       "correct": true
-      },
-      {
-       "no": 301,
-       "home": "Dallas Mavericks",
-       "away": "Boston Celtics",
-       "hs": 101,
-       "as": 125,
-       "pick": "Boston Celtics",
-       "confidence": 60,
-       "winner": "Boston Celtics",
-       "correct": true
-      },
-      {
-       "no": 302,
-       "home": "Milwaukee Bucks",
-       "away": "San Antonio Spurs",
-       "hs": 132,
-       "as": 125,
-       "pick": "San Antonio Spurs",
-       "confidence": 88,
-       "winner": "Milwaukee Bucks",
-       "correct": false
-      },
-      {
-       "no": 303,
-       "home": "Sacramento Kings",
-       "away": "New Orleans Pelicans",
-       "hs": 105,
-       "as": 113,
-       "pick": "New Orleans Pelicans",
-       "confidence": 53,
-       "winner": "New Orleans Pelicans",
-       "correct": true
-      }
-     ]
-    },
     {
      "round": 20261201,
      "games": [
@@ -16990,6 +17029,33 @@
        "confidence": 87,
        "winner": "Los Angeles Lakers",
        "correct": true
+      }
+     ]
+    },
+    {
+     "round": 20261215,
+     "games": [
+      {
+       "no": 358,
+       "home": "Cleveland Cavaliers",
+       "away": "San Antonio Spurs",
+       "hs": 113,
+       "as": 117,
+       "pick": "San Antonio Spurs",
+       "confidence": 76,
+       "winner": "San Antonio Spurs",
+       "correct": true
+      },
+      {
+       "no": 359,
+       "home": "Portland Trail Blazers",
+       "away": "Denver Nuggets",
+       "hs": 111,
+       "as": 120,
+       "pick": "Portland Trail Blazers",
+       "confidence": 60,
+       "winner": "Denver Nuggets",
+       "correct": false
       }
      ]
     }
@@ -22026,7 +22092,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-16T13:05:04.225Z"
+    "updatedAt": "2026-12-16T21:59:33.065Z"
    }
   },
   "afl": {
@@ -45994,7 +46060,7 @@
       "home": 0.438,
       "away": 0.281,
       "draw": 0.281,
-      "xgHome": 1.39,
+      "xgHome": 1.391,
       "xgAway": 1.062,
       "ready": true
      },
@@ -46030,7 +46096,7 @@
       "home": 0.574,
       "away": 0.188,
       "draw": 0.239,
-      "xgHome": 1.822,
+      "xgHome": 1.821,
       "xgAway": 0.948,
       "ready": true
      },
@@ -46075,7 +46141,7 @@
       "home": 0.397,
       "away": 0.331,
       "draw": 0.272,
-      "xgHome": 1.404,
+      "xgHome": 1.405,
       "xgAway": 1.261,
       "ready": true
      },
@@ -46107,7 +46173,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-16T13:05:02.974Z",
+    "updatedAt": "2026-12-16T21:59:31.412Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -50653,7 +50719,7 @@
       "away": 0.327,
       "draw": 0.233,
       "xgHome": 1.848,
-      "xgAway": 1.575,
+      "xgAway": 1.574,
       "ready": true
      }
     ],
@@ -50666,7 +50732,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-16T13:05:04.223Z",
+    "updatedAt": "2026-12-16T21:59:33.064Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -53927,11 +53993,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-17T21:58:36.870Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-18T09:38:04.704Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -54225,6 +54286,11 @@
    "ts": "2026-12-16T13:05:04.559Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-16T21:59:33.618Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
@@ -54247,7 +54313,7 @@
        "edge": 0.092,
        "kickoff": "2026-12-16T01:00:00.000Z",
        "edgeCause": "model-signal",
-       "status": "pending",
+       "status": "won",
        "closePrice": 1.44
       },
       {
