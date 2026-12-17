@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T12:42:55.107Z",
+ "updatedAt": "2026-12-17T18:46:30.334Z",
  "finished": true,
  "config": {
   "players": [
@@ -21848,7 +21848,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-17T12:42:54.707Z"
+    "updatedAt": "2026-12-17T18:46:30.053Z"
    }
   },
   "afl": {
@@ -45929,7 +45929,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-17T12:42:53.412Z",
+    "updatedAt": "2026-12-17T18:46:28.305Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -50438,7 +50438,7 @@
       "home": 0.675,
       "away": 0.128,
       "draw": 0.197,
-      "xgHome": 2.195,
+      "xgHome": 2.194,
       "xgAway": 0.852,
       "ready": true
      },
@@ -50464,7 +50464,7 @@
       "no": 152,
       "home": 0.64,
       "away": 0.152,
-      "draw": 0.208,
+      "draw": 0.209,
       "xgHome": 2.112,
       "xgAway": 0.935,
       "ready": true
@@ -50488,7 +50488,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-17T12:42:54.706Z",
+    "updatedAt": "2026-12-17T18:46:30.051Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -53749,11 +53749,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-18T21:41:06.883Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-19T15:31:25.777Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -54045,6 +54040,11 @@
   },
   {
    "ts": "2026-12-17T12:42:55.107Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-17T18:46:30.334Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
