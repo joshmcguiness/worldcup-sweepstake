@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:20:43.480Z",
+ "updatedAt": "2026-12-18T18:32:51.027Z",
  "finished": true,
  "config": {
   "players": [
@@ -8974,10 +8974,10 @@
     "Brooklyn Nets": 1373.5,
     "Orlando Magic": 1536.3,
     "Miami Heat": 1583.2,
-    "Atlanta Hawks": 1566.4,
+    "Atlanta Hawks": 1581.7,
     "Toronto Raptors": 1456.9,
     "Boston Celtics": 1716.1,
-    "Philadelphia 76ers": 1529.6,
+    "Philadelphia 76ers": 1536.2,
     "Chicago Bulls": 1430.3,
     "Detroit Pistons": 1579.4,
     "Memphis Grizzlies": 1544.4,
@@ -8986,14 +8986,14 @@
     "Washington Wizards": 1327.2,
     "Utah Jazz": 1333.7,
     "LA Clippers": 1389.9,
-    "Dallas Mavericks": 1514.8,
+    "Dallas Mavericks": 1508.2,
     "San Antonio Spurs": 1716.1,
     "Phoenix Suns": 1505,
     "Sacramento Kings": 1257,
-    "Portland Trail Blazers": 1533.3,
+    "Portland Trail Blazers": 1546.7,
     "Minnesota Timberwolves": 1619.9,
-    "Indiana Pacers": 1466.5,
-    "Denver Nuggets": 1558.3
+    "Indiana Pacers": 1453.1,
+    "Denver Nuggets": 1543
    },
    "rated": [
     1,
@@ -9391,9 +9391,12 @@
     369,
     370,
     371,
-    372
+    372,
+    373,
+    374,
+    375
    ],
-   "eloGames": 396,
+   "eloGames": 399,
    "bootstrappedFrom": "nba-2025",
    "book": {
     "round": 20261218,
@@ -9418,7 +9421,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -0.3% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.89
+      "closePrice": 2.16
      },
      {
       "id": "nba-r20261218-381",
@@ -9462,7 +9465,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -0.3% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.67
+      "closePrice": 1.56
      }
     ],
     "slate": [
@@ -16016,23 +16019,23 @@
    "nextKickoff": "2026-12-19T00:00:00.000Z",
    "nextRoundNumber": 20261218,
    "seasonOver": false,
-   "lastKickoff": "2026-12-17T02:30:00.000Z",
+   "lastKickoff": "2026-12-18T02:00:00.000Z",
    "teams": 30,
    "pickRecord": {
-    "correct": 254,
-    "graded": 396,
-    "pct": 64.1,
+    "correct": 256,
+    "graded": 399,
+    "pct": 64.2,
     "bands": [
      {
       "label": "45–55%",
-      "n": 40,
-      "correct": 19,
-      "pct": 48
+      "n": 41,
+      "correct": 20,
+      "pct": 49
      },
      {
       "label": "55–65%",
-      "n": 102,
-      "correct": 63,
+      "n": 104,
+      "correct": 64,
       "pct": 62
      },
      {
@@ -16044,286 +16047,50 @@
     ],
     "recent": {
      "rounds": 5,
-     "correct": 27,
-     "graded": 40,
-     "pct": 67.5
+     "correct": 24,
+     "graded": 35,
+     "pct": 68.6
     }
    },
    "lastRound": {
-    "round": 20261216,
+    "round": 20261217,
     "games": [
      {
-      "no": 360,
-      "home": "Boston Celtics",
-      "away": "Washington Wizards",
-      "hs": 119,
-      "as": 114,
-      "pick": "Boston Celtics",
-      "confidence": 93,
-      "winner": "Boston Celtics",
-      "correct": true
-     },
-     {
-      "no": 361,
-      "home": "Charlotte Hornets",
-      "away": "LA Clippers",
-      "hs": 109,
-      "as": 86,
-      "pick": "Charlotte Hornets",
-      "confidence": 64,
-      "winner": "Charlotte Hornets",
-      "correct": true
-     },
-     {
-      "no": 362,
-      "home": "Detroit Pistons",
-      "away": "Phoenix Suns",
-      "hs": 108,
-      "as": 120,
-      "pick": "Detroit Pistons",
-      "confidence": 75,
-      "winner": "Phoenix Suns",
-      "correct": false
-     },
-     {
-      "no": 363,
+      "no": 373,
       "home": "Indiana Pacers",
-      "away": "Golden State Warriors",
-      "hs": 129,
-      "as": 106,
-      "pick": "Indiana Pacers",
-      "confidence": 54,
-      "winner": "Indiana Pacers",
-      "correct": true
-     },
-     {
-      "no": 364,
-      "home": "Orlando Magic",
-      "away": "Cleveland Cavaliers",
-      "hs": 112,
-      "as": 130,
-      "pick": "Orlando Magic",
-      "confidence": 74,
-      "winner": "Cleveland Cavaliers",
-      "correct": false
-     },
-     {
-      "no": 365,
-      "home": "Brooklyn Nets",
-      "away": "Dallas Mavericks",
-      "hs": 118,
-      "as": 124,
-      "pick": "Dallas Mavericks",
-      "confidence": 59,
-      "winner": "Dallas Mavericks",
-      "correct": true
-     },
-     {
-      "no": 366,
-      "home": "Toronto Raptors",
-      "away": "San Antonio Spurs",
-      "hs": 93,
-      "as": 106,
-      "pick": "San Antonio Spurs",
-      "confidence": 74,
-      "winner": "San Antonio Spurs",
-      "correct": true
-     },
-     {
-      "no": 367,
-      "home": "Chicago Bulls",
-      "away": "Utah Jazz",
-      "hs": 131,
-      "as": 96,
-      "pick": "Chicago Bulls",
-      "confidence": 68,
-      "winner": "Chicago Bulls",
-      "correct": true
-     },
-     {
-      "no": 368,
-      "home": "Memphis Grizzlies",
-      "away": "Miami Heat",
-      "hs": 113,
-      "as": 106,
-      "pick": "Miami Heat",
+      "away": "Portland Trail Blazers",
+      "hs": 100,
+      "as": 108,
+      "pick": "Portland Trail Blazers",
       "confidence": 51,
-      "winner": "Memphis Grizzlies",
-      "correct": false
-     },
-     {
-      "no": 369,
-      "home": "New Orleans Pelicans",
-      "away": "New York Knicks",
-      "hs": 113,
-      "as": 114,
-      "pick": "New York Knicks",
-      "confidence": 68,
-      "winner": "New York Knicks",
+      "winner": "Portland Trail Blazers",
       "correct": true
      },
      {
-      "no": 370,
-      "home": "Oklahoma City Thunder",
-      "away": "Sacramento Kings",
-      "hs": 113,
-      "as": 102,
-      "pick": "Oklahoma City Thunder",
-      "confidence": 88,
-      "winner": "Oklahoma City Thunder",
+      "no": 374,
+      "home": "Philadelphia 76ers",
+      "away": "Dallas Mavericks",
+      "hs": 111,
+      "as": 108,
+      "pick": "Philadelphia 76ers",
+      "confidence": 61,
+      "winner": "Philadelphia 76ers",
       "correct": true
      },
      {
-      "no": 371,
-      "home": "Houston Rockets",
-      "away": "Milwaukee Bucks",
-      "hs": 122,
-      "as": 111,
-      "pick": "Houston Rockets",
-      "confidence": 90,
-      "winner": "Houston Rockets",
-      "correct": true
-     },
-     {
-      "no": 372,
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Lakers",
-      "hs": 118,
-      "as": 121,
-      "pick": "Minnesota Timberwolves",
+      "no": 375,
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "hs": 115,
+      "as": 122,
+      "pick": "Denver Nuggets",
       "confidence": 57,
-      "winner": "Los Angeles Lakers",
+      "winner": "Atlanta Hawks",
       "correct": false
      }
     ]
    },
    "reviews": [
-    {
-     "round": 20261202,
-     "games": [
-      {
-       "no": 312,
-       "home": "Detroit Pistons",
-       "away": "Memphis Grizzlies",
-       "hs": 97,
-       "as": 89,
-       "pick": "Detroit Pistons",
-       "confidence": 75,
-       "winner": "Detroit Pistons",
-       "correct": true
-      },
-      {
-       "no": 313,
-       "home": "Philadelphia 76ers",
-       "away": "Denver Nuggets",
-       "hs": 119,
-       "as": 103,
-       "pick": "Philadelphia 76ers",
-       "confidence": 63,
-       "winner": "Philadelphia 76ers",
-       "correct": true
-      },
-      {
-       "no": 314,
-       "home": "Boston Celtics",
-       "away": "Charlotte Hornets",
-       "hs": 105,
-       "as": 99,
-       "pick": "Boston Celtics",
-       "confidence": 83,
-       "winner": "Boston Celtics",
-       "correct": true
-      },
-      {
-       "no": 315,
-       "home": "Dallas Mavericks",
-       "away": "Orlando Magic",
-       "hs": 96,
-       "as": 104,
-       "pick": "Dallas Mavericks",
-       "confidence": 57,
-       "winner": "Orlando Magic",
-       "correct": false
-      },
-      {
-       "no": 316,
-       "home": "Milwaukee Bucks",
-       "away": "New York Knicks",
-       "hs": 114,
-       "as": 103,
-       "pick": "New York Knicks",
-       "confidence": 73,
-       "winner": "Milwaukee Bucks",
-       "correct": false
-      },
-      {
-       "no": 317,
-       "home": "New Orleans Pelicans",
-       "away": "Los Angeles Lakers",
-       "hs": 123,
-       "as": 129,
-       "pick": "Los Angeles Lakers",
-       "confidence": 76,
-       "winner": "Los Angeles Lakers",
-       "correct": true
-      },
-      {
-       "no": 318,
-       "home": "Oklahoma City Thunder",
-       "away": "Brooklyn Nets",
-       "hs": 111,
-       "as": 119,
-       "pick": "Oklahoma City Thunder",
-       "confidence": 86,
-       "winner": "Brooklyn Nets",
-       "correct": false
-      },
-      {
-       "no": 321,
-       "home": "Atlanta Hawks",
-       "away": "Indiana Pacers",
-       "hs": 119,
-       "as": 127,
-       "pick": "Atlanta Hawks",
-       "confidence": 85,
-       "winner": "Indiana Pacers",
-       "correct": false
-      },
-      {
-       "no": 324,
-       "home": "San Antonio Spurs",
-       "away": "Toronto Raptors",
-       "hs": 120,
-       "as": 109,
-       "pick": "San Antonio Spurs",
-       "confidence": 83,
-       "winner": "San Antonio Spurs",
-       "correct": true
-      },
-      {
-       "no": 319,
-       "home": "Phoenix Suns",
-       "away": "Sacramento Kings",
-       "hs": 116,
-       "as": 101,
-       "pick": "Phoenix Suns",
-       "confidence": 84,
-       "winner": "Phoenix Suns",
-       "correct": true
-      },
-      {
-       "no": 320,
-       "home": "LA Clippers",
-       "away": "Minnesota Timberwolves",
-       "hs": 122,
-       "as": 124,
-       "pick": "Minnesota Timberwolves",
-       "confidence": 70,
-       "winner": "Minnesota Timberwolves",
-       "correct": true
-      }
-     ]
-    },
     {
      "round": 20261203,
      "games": [
@@ -17199,6 +16966,44 @@
        "pick": "Minnesota Timberwolves",
        "confidence": 57,
        "winner": "Los Angeles Lakers",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "round": 20261217,
+     "games": [
+      {
+       "no": 373,
+       "home": "Indiana Pacers",
+       "away": "Portland Trail Blazers",
+       "hs": 100,
+       "as": 108,
+       "pick": "Portland Trail Blazers",
+       "confidence": 51,
+       "winner": "Portland Trail Blazers",
+       "correct": true
+      },
+      {
+       "no": 374,
+       "home": "Philadelphia 76ers",
+       "away": "Dallas Mavericks",
+       "hs": 111,
+       "as": 108,
+       "pick": "Philadelphia 76ers",
+       "confidence": 61,
+       "winner": "Philadelphia 76ers",
+       "correct": true
+      },
+      {
+       "no": 375,
+       "home": "Denver Nuggets",
+       "away": "Atlanta Hawks",
+       "hs": 115,
+       "as": 122,
+       "pick": "Denver Nuggets",
+       "confidence": 57,
+       "winner": "Atlanta Hawks",
        "correct": false
       }
      ]
@@ -22236,7 +22041,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-18T12:20:43.049Z"
+    "updatedAt": "2026-12-18T18:32:50.360Z"
    }
   },
   "afl": {
@@ -31474,7 +31279,7 @@
    "elo": {
     "Philadelphia Eagles": 1430.1,
     "Dallas Cowboys": 1432.6,
-    "Los Angeles Chargers": 1414.9,
+    "Los Angeles Chargers": 1407.8,
     "Kansas City Chiefs": 1533.8,
     "Atlanta Falcons": 1412.7,
     "Tampa Bay Buccaneers": 1456.3,
@@ -31495,7 +31300,7 @@
     "Denver Broncos": 1641,
     "Tennessee Titans": 1345.4,
     "Seattle Seahawks": 1619.3,
-    "San Francisco 49ers": 1680.1,
+    "San Francisco 49ers": 1687.2,
     "Green Bay Packers": 1518.7,
     "Detroit Lions": 1584,
     "Los Angeles Rams": 1554.5,
@@ -31713,9 +31518,10 @@
     205,
     206,
     207,
-    208
+    208,
+    209
    ],
-   "eloGames": 208,
+   "eloGames": 209,
    "bootstrappedFrom": "nfl-2025",
    "book": {
     "round": 15,
@@ -37297,9 +37103,9 @@
     }
    ],
    "pickRecord": {
-    "correct": 125,
-    "graded": 208,
-    "pct": 60.1,
+    "correct": 126,
+    "graded": 209,
+    "pct": 60.3,
     "bands": [
      {
       "label": "45–55%",
@@ -37315,184 +37121,30 @@
      },
      {
       "label": "65%+",
-      "n": 78,
-      "correct": 61,
+      "n": 79,
+      "correct": 62,
       "pct": 78
      }
     ],
     "recent": {
      "rounds": 5,
-     "correct": 48,
-     "graded": 72,
-     "pct": 66.7
+     "correct": 39,
+     "graded": 59,
+     "pct": 66.1
     }
    },
    "lastRound": {
-    "round": 14,
+    "round": 15,
     "games": [
      {
-      "no": 194,
-      "home": "New England Patriots",
-      "away": "Minnesota Vikings",
-      "hs": 9,
-      "as": 10,
-      "pick": "New England Patriots",
-      "confidence": 59,
-      "winner": "Minnesota Vikings",
-      "correct": false
-     },
-     {
-      "no": 195,
-      "home": "Baltimore Ravens",
-      "away": "Tampa Bay Buccaneers",
-      "hs": 32,
-      "as": 33,
-      "pick": "Baltimore Ravens",
-      "confidence": 55,
-      "winner": "Tampa Bay Buccaneers",
-      "correct": false
-     },
-     {
-      "no": 196,
-      "home": "Carolina Panthers",
-      "away": "New Orleans Saints",
-      "hs": 52,
-      "as": 35,
-      "pick": "Carolina Panthers",
-      "confidence": 69,
-      "winner": "Carolina Panthers",
-      "correct": true
-     },
-     {
-      "no": 197,
-      "home": "Cleveland Browns",
-      "away": "Atlanta Falcons",
-      "hs": 27,
-      "as": 13,
-      "pick": "Cleveland Browns",
-      "confidence": 65,
-      "winner": "Cleveland Browns",
-      "correct": true
-     },
-     {
-      "no": 198,
-      "home": "Detroit Lions",
-      "away": "Tennessee Titans",
-      "hs": 31,
-      "as": 24,
-      "pick": "Detroit Lions",
-      "confidence": 82,
-      "winner": "Detroit Lions",
-      "correct": true
-     },
-     {
-      "no": 199,
-      "home": "Miami Dolphins",
-      "away": "Chicago Bears",
-      "hs": 23,
-      "as": 29,
-      "pick": "Chicago Bears",
-      "confidence": 78,
-      "winner": "Chicago Bears",
-      "correct": true
-     },
-     {
-      "no": 200,
-      "home": "New York Jets",
-      "away": "Denver Broncos",
-      "hs": 22,
-      "as": 24,
-      "pick": "Denver Broncos",
-      "confidence": 73,
-      "winner": "Denver Broncos",
-      "correct": true
-     },
-     {
-      "no": 201,
-      "home": "Philadelphia Eagles",
-      "away": "Indianapolis Colts",
-      "hs": 0,
-      "as": 27,
-      "pick": "Philadelphia Eagles",
-      "confidence": 63,
-      "winner": "Indianapolis Colts",
-      "correct": false
-     },
-     {
-      "no": 202,
-      "home": "Washington Commanders",
-      "away": "Houston Texans",
-      "hs": 22,
-      "as": 19,
-      "pick": "Houston Texans",
-      "confidence": 51,
-      "winner": "Washington Commanders",
-      "correct": false
-     },
-     {
-      "no": 204,
-      "home": "Cincinnati Bengals",
-      "away": "Kansas City Chiefs",
-      "hs": 30,
-      "as": 20,
-      "pick": "Cincinnati Bengals",
-      "confidence": 52,
-      "winner": "Cincinnati Bengals",
-      "correct": true
-     },
-     {
-      "no": 203,
-      "home": "Las Vegas Raiders",
-      "away": "Los Angeles Chargers",
-      "hs": 18,
-      "as": 41,
-      "pick": "Las Vegas Raiders",
-      "confidence": 63,
-      "winner": "Los Angeles Chargers",
-      "correct": false
-     },
-     {
-      "no": 205,
-      "home": "Seattle Seahawks",
-      "away": "New York Giants",
-      "hs": 38,
-      "as": 10,
-      "pick": "Seattle Seahawks",
-      "confidence": 72,
-      "winner": "Seattle Seahawks",
-      "correct": true
-     },
-     {
-      "no": 206,
-      "home": "San Francisco 49ers",
-      "away": "Los Angeles Rams",
-      "hs": 27,
-      "as": 12,
+      "no": 209,
+      "home": "Los Angeles Chargers",
+      "away": "San Francisco 49ers",
+      "hs": 21,
+      "as": 31,
       "pick": "San Francisco 49ers",
-      "confidence": 71,
+      "confidence": 77,
       "winner": "San Francisco 49ers",
-      "correct": true
-     },
-     {
-      "no": 207,
-      "home": "Green Bay Packers",
-      "away": "Buffalo Bills",
-      "hs": 37,
-      "as": 40,
-      "pick": "Buffalo Bills",
-      "confidence": 58,
-      "winner": "Buffalo Bills",
-      "correct": true
-     },
-     {
-      "no": 208,
-      "home": "Jacksonville Jaguars",
-      "away": "Pittsburgh Steelers",
-      "hs": 27,
-      "as": 9,
-      "pick": "Jacksonville Jaguars",
-      "confidence": 59,
-      "winner": "Jacksonville Jaguars",
       "correct": true
      }
     ]
@@ -39855,6 +39507,22 @@
        "correct": true
       }
      ]
+    },
+    {
+     "round": 15,
+     "games": [
+      {
+       "no": 209,
+       "home": "Los Angeles Chargers",
+       "away": "San Francisco 49ers",
+       "hs": 21,
+       "as": 31,
+       "pick": "San Francisco 49ers",
+       "confidence": 77,
+       "winner": "San Francisco 49ers",
+       "correct": true
+      }
+     ]
     }
    ],
    "earlyOdds": null,
@@ -39874,7 +39542,7 @@
    ],
    "paper": null,
    "seasonOver": false,
-   "lastKickoff": "2026-12-15T01:15:00.000Z"
+   "lastKickoff": "2026-12-18T01:15:00.000Z"
   },
   "eflc": {
    "elo": {
@@ -46273,7 +45941,7 @@
      },
      {
       "no": 259,
-      "home": 0.397,
+      "home": 0.398,
       "away": 0.331,
       "draw": 0.272,
       "xgHome": 1.405,
@@ -46294,7 +45962,7 @@
       "home": 0.378,
       "away": 0.335,
       "draw": 0.287,
-      "xgHome": 1.258,
+      "xgHome": 1.259,
       "xgAway": 1.17,
       "ready": true
      }
@@ -46308,7 +45976,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-18T12:20:41.843Z",
+    "updatedAt": "2026-12-18T18:32:49.067Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -50867,7 +50535,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-18T12:20:43.047Z",
+    "updatedAt": "2026-12-18T18:32:50.359Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -54128,11 +53796,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-20T15:10:37.754Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-20T21:38:43.716Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -54426,6 +54089,11 @@
    "ts": "2026-12-18T12:20:43.480Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-18T18:32:51.027Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
