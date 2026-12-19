@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T16:49:16.377Z",
+ "updatedAt": "2026-12-19T17:59:55.164Z",
  "finished": true,
  "config": {
   "players": [
@@ -21836,7 +21836,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-19T16:49:16.011Z"
+    "updatedAt": "2026-12-19T17:59:54.646Z"
    }
   },
   "afl": {
@@ -45581,7 +45581,7 @@
       "home": 0.487,
       "away": 0.286,
       "draw": 0.227,
-      "xgHome": 1.97,
+      "xgHome": 1.969,
       "xgAway": 1.48,
       "ready": true
      },
@@ -45667,7 +45667,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-19T16:49:14.719Z",
+    "updatedAt": "2026-12-19T17:59:52.960Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -47530,25 +47530,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-19T17:30:00.000Z",
+   "nextKickoff": "2026-12-20T14:00:00.000Z",
    "nextRoundNumber": 16,
    "teams": 23,
    "expectedStart": "mid-August 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 157,
-     "home": "Liverpool",
-     "away": "Spurs",
-     "kickoff": "2026-12-19T17:30:00.000Z",
-     "homeProb": 0.504,
-     "drawProb": 0.239,
-     "awayProb": 0.257,
-     "winner": "Liverpool",
-     "confidence": 50,
-     "dcTeam": "Liverpool",
-     "dcProb": 0.743
-    },
     {
      "no": 154,
      "home": "Brighton",
@@ -50075,15 +50062,6 @@
     ],
     "predictions": [
      {
-      "no": 157,
-      "home": 0.492,
-      "away": 0.241,
-      "draw": 0.267,
-      "xgHome": 1.552,
-      "xgAway": 1.013,
-      "ready": true
-     },
-     {
       "no": 154,
       "home": 0.675,
       "away": 0.128,
@@ -50138,7 +50116,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-19T16:49:16.009Z",
+    "updatedAt": "2026-12-19T17:59:54.644Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -53399,11 +53377,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-22T00:49:27.178Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-22T14:23:11.492Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; NFL odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -53695,6 +53668,11 @@
   },
   {
    "ts": "2026-12-19T16:49:16.377Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-19T17:59:55.164Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
