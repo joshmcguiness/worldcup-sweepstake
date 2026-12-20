@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T17:04:52.914Z",
+ "updatedAt": "2026-12-20T18:04:57.651Z",
  "finished": true,
  "config": {
   "players": [
@@ -9437,7 +9437,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -0.5% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.67
+      "closePrice": 1.72
      },
      {
       "id": "nba-r20261220-397",
@@ -22119,7 +22119,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-20T17:04:52.612Z"
+    "updatedAt": "2026-12-20T18:04:57.362Z"
    }
   },
   "afl": {
@@ -31648,7 +31648,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "a 45% edge sits in the suspect 20–50% band — half conviction (backtests found it thin)",
       "status": "pending",
-      "closePrice": 2.83
+      "closePrice": 2.79
      },
      {
       "id": "nfl-r15-221",
@@ -37040,84 +37040,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-20T18:00:00.000Z",
+   "nextKickoff": "2026-12-20T21:05:00.000Z",
    "nextRoundNumber": 15,
    "teams": 32,
    "expectedStart": "10 September 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 212,
-     "home": "Carolina Panthers",
-     "away": "Cincinnati Bengals",
-     "kickoff": "2026-12-20T18:00:00.000Z",
-     "homeProb": 0.531,
-     "winner": "Carolina Panthers",
-     "confidence": 53
-    },
-    {
-     "no": 213,
-     "home": "Green Bay Packers",
-     "away": "Miami Dolphins",
-     "kickoff": "2026-12-20T18:00:00.000Z",
-     "homeProb": 0.773,
-     "winner": "Green Bay Packers",
-     "confidence": 77
-    },
-    {
-     "no": 214,
-     "home": "Houston Texans",
-     "away": "Jacksonville Jaguars",
-     "kickoff": "2026-12-20T18:00:00.000Z",
-     "homeProb": 0.434,
-     "winner": "Jacksonville Jaguars",
-     "confidence": 57
-    },
-    {
-     "no": 215,
-     "home": "New York Giants",
-     "away": "Cleveland Browns",
-     "kickoff": "2026-12-20T18:00:00.000Z",
-     "homeProb": 0.542,
-     "winner": "New York Giants",
-     "confidence": 54
-    },
-    {
-     "no": 216,
-     "home": "Pittsburgh Steelers",
-     "away": "Baltimore Ravens",
-     "kickoff": "2026-12-20T18:00:00.000Z",
-     "homeProb": 0.744,
-     "winner": "Pittsburgh Steelers",
-     "confidence": 74
-    },
-    {
-     "no": 217,
-     "home": "Tampa Bay Buccaneers",
-     "away": "New Orleans Saints",
-     "kickoff": "2026-12-20T18:00:00.000Z",
-     "homeProb": 0.655,
-     "winner": "Tampa Bay Buccaneers",
-     "confidence": 66
-    },
-    {
-     "no": 218,
-     "home": "Tennessee Titans",
-     "away": "Indianapolis Colts",
-     "kickoff": "2026-12-20T18:00:00.000Z",
-     "homeProb": 0.461,
-     "winner": "Indianapolis Colts",
-     "confidence": 54
-    },
-    {
-     "no": 219,
-     "home": "Washington Commanders",
-     "away": "Atlanta Falcons",
-     "kickoff": "2026-12-20T18:00:00.000Z",
-     "homeProb": 0.649,
-     "winner": "Washington Commanders",
-     "confidence": 65
-    },
     {
      "no": 220,
      "home": "Arizona Cardinals",
@@ -46146,7 +46074,7 @@
       "away": 0.286,
       "draw": 0.227,
       "xgHome": 1.969,
-      "xgAway": 1.48,
+      "xgAway": 1.479,
       "ready": true
      },
      {
@@ -46231,7 +46159,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-20T17:04:51.341Z",
+    "updatedAt": "2026-12-20T18:04:56.179Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -50602,7 +50530,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-20T17:04:52.611Z",
+    "updatedAt": "2026-12-20T18:04:57.361Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -53863,11 +53791,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-23T10:08:33.190Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-24T01:25:45.302Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; NFL odds fetched; EFL Championship odds fetched; EPL early odds banked (steam baseline); MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -54161,6 +54084,11 @@
    "ts": "2026-12-20T17:04:52.914Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; NFL odds fetched (closing); EFL Championship early odds banked (steam baseline); EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-20T18:04:57.651Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched (closing); NFL odds fetched (closing); EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
