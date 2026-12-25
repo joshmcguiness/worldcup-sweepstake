@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T00:59:23.283Z",
+ "updatedAt": "2026-12-25T13:25:43.829Z",
  "finished": true,
  "config": {
   "players": [
@@ -22274,7 +22274,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-25T00:59:22.977Z"
+    "updatedAt": "2026-12-25T13:25:43.610Z"
    }
   },
   "afl": {
@@ -31793,7 +31793,7 @@
       "edgeCause": "model-signal",
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "status": "pending",
-      "closePrice": 1.5
+      "closePrice": 1.55
      },
      {
       "id": "nfl-r16-232",
@@ -31815,7 +31815,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "a 48% edge sits in the suspect 20–50% band — half conviction (backtests found it thin)",
       "status": "pending",
-      "closePrice": 2.12
+      "closePrice": 2.24
      },
      {
       "id": "nfl-r16-234",
@@ -31858,7 +31858,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "a 40% edge sits in the suspect 20–50% band — half conviction (backtests found it thin)",
       "status": "pending",
-      "closePrice": 2.33
+      "closePrice": 2.31
      },
      {
       "id": "nfl-r16-237",
@@ -31880,7 +31880,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "a 29% edge sits in the suspect 20–50% band — half conviction (backtests found it thin)",
       "status": "pending",
-      "closePrice": 2.28
+      "closePrice": 2.3
      }
     ],
     "slate": [
@@ -37637,21 +37637,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-25T01:15:00.000Z",
+   "nextKickoff": "2026-12-25T18:00:00.000Z",
    "nextRoundNumber": 16,
    "teams": 32,
    "expectedStart": "10 September 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 225,
-     "home": "Philadelphia Eagles",
-     "away": "Houston Texans",
-     "kickoff": "2026-12-25T01:15:00.000Z",
-     "homeProb": 0.475,
-     "winner": "Houston Texans",
-     "confidence": 53
-    },
     {
      "no": 226,
      "home": "Chicago Bears",
@@ -47055,8 +47046,8 @@
       "home": 0.488,
       "away": 0.287,
       "draw": 0.225,
-      "xgHome": 2.001,
-      "xgAway": 1.505,
+      "xgHome": 2,
+      "xgAway": 1.504,
       "ready": true
      },
      {
@@ -47082,7 +47073,7 @@
       "home": 0.449,
       "away": 0.263,
       "draw": 0.288,
-      "xgHome": 1.355,
+      "xgHome": 1.356,
       "xgAway": 0.975,
       "ready": true
      },
@@ -47141,7 +47132,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-25T00:59:21.776Z",
+    "updatedAt": "2026-12-25T13:25:42.419Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -51793,7 +51784,7 @@
      {
       "no": 164,
       "home": 0.469,
-      "away": 0.252,
+      "away": 0.253,
       "draw": 0.279,
       "xgHome": 1.438,
       "xgAway": 0.987,
@@ -51881,7 +51872,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-25T00:59:22.975Z",
+    "updatedAt": "2026-12-25T13:25:43.608Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -55142,11 +55133,6 @@
  },
  "log": [
   {
-   "ts": "2026-11-29T21:31:42.183Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched (closing); EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-11-30T10:55:09.546Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -55440,6 +55426,11 @@
    "ts": "2026-12-25T00:59:23.283Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-25T13:25:43.829Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; NFL odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
@@ -55463,7 +55454,7 @@
        "kickoff": "2026-12-25T18:00:00.000Z",
        "edgeCause": "model-signal",
        "status": "pending",
-       "closePrice": 1.5
+       "closePrice": 1.55
       },
       {
        "id": "nfl-r16-234",
