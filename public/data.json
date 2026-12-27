@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:34:16.739Z",
+ "updatedAt": "2026-12-27T00:16:12.412Z",
  "finished": true,
  "config": {
   "players": [
@@ -16077,42 +16077,6 @@
    ],
    "predictions": [
     {
-     "no": 436,
-     "home": "Atlanta Hawks",
-     "away": "Charlotte Hornets",
-     "kickoff": "2026-12-26T20:30:00.000Z",
-     "homeProb": 0.704,
-     "winner": "Atlanta Hawks",
-     "confidence": 70
-    },
-    {
-     "no": 437,
-     "home": "Utah Jazz",
-     "away": "Indiana Pacers",
-     "kickoff": "2026-12-26T22:00:00.000Z",
-     "homeProb": 0.388,
-     "winner": "Indiana Pacers",
-     "confidence": 61
-    },
-    {
-     "no": 438,
-     "home": "Brooklyn Nets",
-     "away": "New Orleans Pelicans",
-     "kickoff": "2026-12-26T23:00:00.000Z",
-     "homeProb": 0.692,
-     "winner": "Brooklyn Nets",
-     "confidence": 69
-    },
-    {
-     "no": 439,
-     "home": "Orlando Magic",
-     "away": "Toronto Raptors",
-     "kickoff": "2026-12-27T00:00:00.000Z",
-     "homeProb": 0.68,
-     "winner": "Orlando Magic",
-     "confidence": 68
-    },
-    {
      "no": 440,
      "home": "Chicago Bulls",
      "away": "Detroit Pistons",
@@ -16142,7 +16106,7 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-26T20:30:00.000Z",
+   "nextKickoff": "2026-12-27T01:00:00.000Z",
    "nextRoundNumber": 20261226,
    "seasonOver": false,
    "lastKickoff": "2026-12-26T03:30:00.000Z",
@@ -22475,7 +22439,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-26T18:34:16.428Z"
+    "updatedAt": "2026-12-27T00:16:11.849Z"
    }
   },
   "afl": {
@@ -37843,21 +37807,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-26T21:30:00.000Z",
+   "nextKickoff": "2026-12-27T01:00:00.000Z",
    "nextRoundNumber": 16,
    "teams": 32,
    "expectedStart": "10 September 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 238,
-     "home": "Indianapolis Colts",
-     "away": "Cincinnati Bengals",
-     "kickoff": "2026-12-26T21:30:00.000Z",
-     "homeProb": 0.41,
-     "winner": "Cincinnati Bengals",
-     "confidence": 59
-    },
     {
      "no": 239,
      "home": "Minnesota Vikings",
@@ -47185,7 +47140,7 @@
      {
       "no": 286,
       "home": 0.283,
-      "away": 0.451,
+      "away": 0.45,
       "draw": 0.267,
       "xgHome": 1.157,
       "xgAway": 1.521,
@@ -47205,7 +47160,7 @@
       "home": 0.504,
       "away": 0.278,
       "draw": 0.218,
-      "xgHome": 2.108,
+      "xgHome": 2.107,
       "xgAway": 1.541,
       "ready": true
      },
@@ -47215,7 +47170,7 @@
       "away": 0.398,
       "draw": 0.241,
       "xgHome": 1.592,
-      "xgAway": 1.681,
+      "xgAway": 1.68,
       "ready": true
      }
     ],
@@ -47228,7 +47183,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-26T18:34:15.243Z",
+    "updatedAt": "2026-12-27T00:16:10.403Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -49101,25 +49056,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-26T20:00:00.000Z",
+   "nextKickoff": "2026-12-27T14:00:00.000Z",
    "nextRoundNumber": 17,
    "teams": 23,
    "expectedStart": "mid-August 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 169,
-     "home": "Newcastle",
-     "away": "Man City",
-     "kickoff": "2026-12-26T20:00:00.000Z",
-     "homeProb": 0.303,
-     "drawProb": 0.278,
-     "awayProb": 0.419,
-     "winner": "Man City",
-     "confidence": 42,
-     "dcTeam": "Man City",
-     "dcProb": 0.697
-    },
     {
      "no": 162,
      "home": "Coventry",
@@ -51791,20 +51733,11 @@
     ],
     "predictions": [
      {
-      "no": 169,
-      "home": 0.317,
-      "away": 0.43,
-      "draw": 0.253,
-      "xgHome": 1.364,
-      "xgAway": 1.62,
-      "ready": true
-     },
-     {
       "no": 162,
       "home": 0.31,
       "away": 0.455,
       "draw": 0.235,
-      "xgHome": 1.499,
+      "xgHome": 1.5,
       "xgAway": 1.849,
       "ready": true
      },
@@ -51836,7 +51769,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-26T18:34:16.427Z",
+    "updatedAt": "2026-12-27T00:16:11.848Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -55097,11 +55030,6 @@
  },
  "log": [
   {
-   "ts": "2026-12-02T23:42:11.076Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-12-03T16:11:57.909Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; NFL odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -55395,6 +55323,11 @@
    "ts": "2026-12-26T18:34:16.739Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-27T00:16:12.412Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
