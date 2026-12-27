@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:55:38.783Z",
+ "updatedAt": "2026-12-27T18:40:06.439Z",
  "finished": true,
  "config": {
   "players": [
@@ -9488,7 +9488,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -0.9% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.33
+      "closePrice": 1.3
      },
      {
       "id": "nba-r20261227-449",
@@ -9510,7 +9510,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -0.9% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.65
+      "closePrice": 1.8
      },
      {
       "id": "nba-r20261227-450",
@@ -9532,7 +9532,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -0.9% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.44
+      "closePrice": 1.53
      },
      {
       "id": "nba-r20261227-452",
@@ -9554,7 +9554,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -0.9% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.82
+      "closePrice": 1.85
      },
      {
       "id": "nba-r20261227-454",
@@ -9576,7 +9576,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -0.9% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.73
+      "closePrice": 1.74
      }
     ],
     "slate": [
@@ -22880,7 +22880,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-27T12:55:38.226Z"
+    "updatedAt": "2026-12-27T18:40:06.175Z"
    }
   },
   "afl": {
@@ -32449,7 +32449,7 @@
       "edgeCause": "model-signal",
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "status": "pending",
-      "closePrice": 1.64
+      "closePrice": 1.67
      },
      {
       "id": "nfl-r16-240",
@@ -32471,7 +32471,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "a 40% edge sits in the suspect 20–50% band — half conviction (backtests found it thin)",
       "status": "pending",
-      "closePrice": 2.28
+      "closePrice": 2.49
      },
      {
       "id": "nfl-r16-237",
@@ -32493,7 +32493,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "a 29% edge sits in the suspect 20–50% band — half conviction (backtests found it thin)",
       "status": "pending",
-      "closePrice": 2.47
+      "closePrice": 3.5
      }
     ],
     "slate": [
@@ -38250,66 +38250,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-27T18:00:00.000Z",
+   "nextKickoff": "2026-12-27T21:05:00.000Z",
    "nextRoundNumber": 16,
    "teams": 32,
    "expectedStart": "10 September 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 229,
-     "home": "Baltimore Ravens",
-     "away": "Cleveland Browns",
-     "kickoff": "2026-12-27T18:00:00.000Z",
-     "homeProb": 0.482,
-     "winner": "Cleveland Browns",
-     "confidence": 52
-    },
-    {
-     "no": 230,
-     "home": "Miami Dolphins",
-     "away": "Los Angeles Chargers",
-     "kickoff": "2026-12-27T18:00:00.000Z",
-     "homeProb": 0.481,
-     "winner": "Los Angeles Chargers",
-     "confidence": 52
-    },
-    {
-     "no": 231,
-     "home": "New Orleans Saints",
-     "away": "Arizona Cardinals",
-     "kickoff": "2026-12-27T18:00:00.000Z",
-     "homeProb": 0.619,
-     "winner": "New Orleans Saints",
-     "confidence": 62
-    },
-    {
-     "no": 232,
-     "home": "New York Jets",
-     "away": "New England Patriots",
-     "kickoff": "2026-12-27T18:00:00.000Z",
-     "homeProb": 0.299,
-     "winner": "New England Patriots",
-     "confidence": 70
-    },
-    {
-     "no": 237,
-     "home": "Atlanta Falcons",
-     "away": "Tampa Bay Buccaneers",
-     "kickoff": "2026-12-27T18:00:00.000Z",
-     "homeProb": 0.566,
-     "winner": "Atlanta Falcons",
-     "confidence": 57
-    },
-    {
-     "no": 240,
-     "home": "Pittsburgh Steelers",
-     "away": "Carolina Panthers",
-     "kickoff": "2026-12-27T18:00:00.000Z",
-     "homeProb": 0.601,
-     "winner": "Pittsburgh Steelers",
-     "confidence": 60
-    },
     {
      "no": 233,
      "home": "Las Vegas Raiders",
@@ -47810,7 +47756,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-27T12:55:36.540Z",
+    "updatedAt": "2026-12-27T18:40:04.774Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -49690,38 +49636,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-27T14:00:00.000Z",
+   "nextKickoff": "2026-12-27T19:00:00.000Z",
    "nextRoundNumber": 17,
    "teams": 23,
    "expectedStart": "mid-August 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 162,
-     "home": "Coventry",
-     "away": "Chelsea",
-     "kickoff": "2026-12-27T14:00:00.000Z",
-     "homeProb": 0.34,
-     "drawProb": 0.32,
-     "awayProb": 0.34,
-     "winner": "Coventry",
-     "confidence": 34,
-     "dcTeam": "Coventry",
-     "dcProb": 0.66
-    },
-    {
-     "no": 168,
-     "home": "Man Utd",
-     "away": "Nott'm Forest",
-     "kickoff": "2026-12-27T16:30:00.000Z",
-     "homeProb": 0.365,
-     "drawProb": 0.306,
-     "awayProb": 0.329,
-     "winner": "Man Utd",
-     "confidence": 37,
-     "dcTeam": "Man Utd",
-     "dcProb": 0.671
-    },
     {
      "no": 163,
      "home": "Crystal Palace",
@@ -52416,26 +52336,8 @@
     ],
     "predictions": [
      {
-      "no": 162,
-      "home": 0.31,
-      "away": 0.455,
-      "draw": 0.235,
-      "xgHome": 1.5,
-      "xgAway": 1.849,
-      "ready": true
-     },
-     {
-      "no": 168,
-      "home": 0.456,
-      "away": 0.294,
-      "draw": 0.25,
-      "xgHome": 1.683,
-      "xgAway": 1.313,
-      "ready": true
-     },
-     {
       "no": 163,
-      "home": 0.177,
+      "home": 0.178,
       "away": 0.593,
       "draw": 0.23,
       "xgHome": 0.947,
@@ -52452,7 +52354,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-27T12:55:38.225Z",
+    "updatedAt": "2026-12-27T18:40:06.173Z",
     "source": "early"
    },
    "seasonOver": false,
@@ -55713,11 +55615,6 @@
  },
  "log": [
   {
-   "ts": "2026-12-04T06:41:01.093Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-12-04T10:29:27.535Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -56011,6 +55908,11 @@
    "ts": "2026-12-27T12:55:38.783Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; NFL odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-27T18:40:06.439Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched (closing); NFL odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
@@ -56049,7 +55951,7 @@
        "kickoff": "2026-12-27T21:25:00.000Z",
        "edgeCause": "model-signal",
        "status": "pending",
-       "closePrice": 1.64
+       "closePrice": 1.67
       },
       {
        "id": "nba-r20261222-412",
