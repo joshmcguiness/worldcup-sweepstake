@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T21:00:43.168Z",
+ "updatedAt": "2026-12-30T01:48:45.045Z",
  "finished": true,
  "config": {
   "players": [
@@ -16323,60 +16323,6 @@
    ],
    "predictions": [
     {
-     "no": 459,
-     "home": "Atlanta Hawks",
-     "away": "Chicago Bulls",
-     "kickoff": "2026-12-30T00:00:00.000Z",
-     "homeProb": 0.719,
-     "winner": "Atlanta Hawks",
-     "confidence": 72
-    },
-    {
-     "no": 460,
-     "home": "Charlotte Hornets",
-     "away": "Orlando Magic",
-     "kickoff": "2026-12-30T00:00:00.000Z",
-     "homeProb": 0.587,
-     "winner": "Charlotte Hornets",
-     "confidence": 59
-    },
-    {
-     "no": 461,
-     "home": "Indiana Pacers",
-     "away": "LA Clippers",
-     "kickoff": "2026-12-30T00:00:00.000Z",
-     "homeProb": 0.762,
-     "winner": "Indiana Pacers",
-     "confidence": 76
-    },
-    {
-     "no": 462,
-     "home": "Dallas Mavericks",
-     "away": "Miami Heat",
-     "kickoff": "2026-12-30T01:00:00.000Z",
-     "homeProb": 0.611,
-     "winner": "Dallas Mavericks",
-     "confidence": 61
-    },
-    {
-     "no": 463,
-     "home": "Memphis Grizzlies",
-     "away": "San Antonio Spurs",
-     "kickoff": "2026-12-30T01:00:00.000Z",
-     "homeProb": 0.33,
-     "winner": "San Antonio Spurs",
-     "confidence": 67
-    },
-    {
-     "no": 464,
-     "home": "Oklahoma City Thunder",
-     "away": "Milwaukee Bucks",
-     "kickoff": "2026-12-30T01:00:00.000Z",
-     "homeProb": 0.893,
-     "winner": "Oklahoma City Thunder",
-     "confidence": 89
-    },
-    {
      "no": 465,
      "home": "Portland Trail Blazers",
      "away": "Brooklyn Nets",
@@ -16406,7 +16352,7 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-30T00:00:00.000Z",
+   "nextKickoff": "2026-12-30T03:00:00.000Z",
    "nextRoundNumber": 20261229,
    "seasonOver": false,
    "lastKickoff": "2026-12-28T02:00:00.000Z",
@@ -22937,7 +22883,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-29T21:00:42.798Z"
+    "updatedAt": "2026-12-30T01:48:44.765Z"
    }
   },
   "afl": {
@@ -48399,7 +48345,7 @@
       "home": 0.27,
       "away": 0.476,
       "draw": 0.254,
-      "xgHome": 1.194,
+      "xgHome": 1.195,
       "xgAway": 1.655,
       "ready": true
      },
@@ -48418,7 +48364,7 @@
       "away": 0.121,
       "draw": 0.204,
       "xgHome": 2.074,
-      "xgAway": 0.757,
+      "xgAway": 0.758,
       "ready": true
      },
      {
@@ -48435,7 +48381,7 @@
       "home": 0.504,
       "away": 0.29,
       "draw": 0.206,
-      "xgHome": 2.31,
+      "xgHome": 2.309,
       "xgAway": 1.746,
       "ready": true
      },
@@ -48494,7 +48440,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-29T21:00:41.324Z",
+    "updatedAt": "2026-12-30T01:48:43.599Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -53242,7 +53188,7 @@
       "no": 175,
       "home": 0.208,
       "away": 0.521,
-      "draw": 0.27,
+      "draw": 0.271,
       "xgHome": 0.87,
       "xgAway": 1.527,
       "ready": true
@@ -53271,7 +53217,7 @@
       "away": 0.31,
       "draw": 0.253,
       "xgHome": 1.622,
-      "xgAway": 1.337,
+      "xgAway": 1.336,
       "ready": true
      },
      {
@@ -53293,7 +53239,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-29T21:00:42.796Z",
+    "updatedAt": "2026-12-30T01:48:44.763Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -56554,11 +56500,6 @@
  },
  "log": [
   {
-   "ts": "2026-12-06T15:27:55.395Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched; NFL odds fetched (closing); EFL Championship odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-12-06T21:35:07.747Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched (closing); NFL odds fetched (closing); EPL early odds banked (steam baseline); MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -56850,6 +56791,11 @@
   },
   {
    "ts": "2026-12-29T21:00:43.168Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-30T01:48:45.045Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
