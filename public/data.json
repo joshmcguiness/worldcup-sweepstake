@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T23:51:57.188Z",
+ "updatedAt": "2026-12-31T01:27:35.512Z",
  "finished": true,
  "config": {
   "players": [
@@ -9535,7 +9535,7 @@
       "causeNote": "lineups as-rated, price steady, edge clear of the vig — a genuine model call",
       "warning": "rolling 20-bet CLV is -2.0% — half stakes until it beats the close again",
       "status": "pending",
-      "closePrice": 1.56
+      "closePrice": 1.54
      }
     ],
     "slate": [
@@ -16279,33 +16279,6 @@
    ],
    "predictions": [
     {
-     "no": 468,
-     "home": "Detroit Pistons",
-     "away": "New Orleans Pelicans",
-     "kickoff": "2026-12-31T00:00:00.000Z",
-     "homeProb": 0.887,
-     "winner": "Detroit Pistons",
-     "confidence": 89
-    },
-    {
-     "no": 469,
-     "home": "Toronto Raptors",
-     "away": "Washington Wizards",
-     "kickoff": "2026-12-31T00:30:00.000Z",
-     "homeProb": 0.704,
-     "winner": "Toronto Raptors",
-     "confidence": 70
-    },
-    {
-     "no": 470,
-     "home": "Chicago Bulls",
-     "away": "Boston Celtics",
-     "kickoff": "2026-12-31T01:00:00.000Z",
-     "homeProb": 0.219,
-     "winner": "Boston Celtics",
-     "confidence": 78
-    },
-    {
      "no": 471,
      "home": "Phoenix Suns",
      "away": "Philadelphia 76ers",
@@ -16335,7 +16308,7 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2026-12-31T00:00:00.000Z",
+   "nextKickoff": "2026-12-31T02:00:00.000Z",
    "nextRoundNumber": 20261230,
    "seasonOver": false,
    "lastKickoff": "2026-12-30T03:30:00.000Z",
@@ -22789,7 +22762,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2026-12-30T23:51:56.972Z"
+    "updatedAt": "2026-12-31T01:27:35.128Z"
    }
   },
   "afl": {
@@ -48518,7 +48491,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2026-12-30T23:51:55.698Z",
+    "updatedAt": "2026-12-31T01:27:33.915Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -48526,29 +48499,29 @@
   },
   "epl": {
    "elo": {
-    "Liverpool": 1570.4,
-    "Bournemouth": 1530,
-    "Aston Villa": 1579.7,
-    "Newcastle": 1511.6,
+    "Liverpool": 1588.7,
+    "Bournemouth": 1542.6,
+    "Aston Villa": 1561.4,
+    "Newcastle": 1508.1,
     "Brighton": 1574.5,
-    "Fulham": 1438.1,
-    "Sunderland": 1475.2,
+    "Fulham": 1430.2,
+    "Sunderland": 1461.3,
     "West Ham": 1469.1,
     "Spurs": 1491.7,
     "Burnley": 1374.6,
     "Wolves": 1393.6,
     "Man City": 1628.5,
-    "Nott'm Forest": 1473.5,
-    "Brentford": 1541.4,
-    "Chelsea": 1502.9,
-    "Crystal Palace": 1415.1,
-    "Man Utd": 1481.6,
-    "Arsenal": 1672.5,
+    "Nott'm Forest": 1477,
+    "Brentford": 1554.2,
+    "Chelsea": 1516.8,
+    "Crystal Palace": 1402.5,
+    "Man Utd": 1495.5,
+    "Arsenal": 1680.4,
     "Leeds": 1562.5,
     "Everton": 1448.4,
-    "Coventry": 1430.6,
+    "Coventry": 1417.8,
     "Hull": 1517.5,
-    "Ipswich": 1417
+    "Ipswich": 1403.1
    },
    "rated": [
     1,
@@ -48723,9 +48696,16 @@
     163,
     176,
     180,
-    174
+    174,
+    172,
+    173,
+    175,
+    178,
+    179,
+    171,
+    177
    ],
-   "eloGames": 173,
+   "eloGames": 180,
    "bootstrappedFrom": "epl-2025",
    "book": null,
    "history": [
@@ -50428,104 +50408,104 @@
      "home": "Brighton",
      "away": "Man Utd",
      "kickoff": "2027-01-02T12:30:00.000Z",
-     "homeProb": 0.525,
-     "drawProb": 0.23,
-     "awayProb": 0.245,
+     "homeProb": 0.507,
+     "drawProb": 0.238,
+     "awayProb": 0.255,
      "winner": "Brighton",
-     "confidence": 53,
+     "confidence": 51,
      "dcTeam": "Brighton",
-     "dcProb": 0.755
+     "dcProb": 0.745
     },
     {
      "no": 182,
      "home": "Arsenal",
      "away": "Ipswich",
      "kickoff": "2027-01-02T15:00:00.000Z",
-     "homeProb": 0.716,
-     "drawProb": 0.153,
-     "awayProb": 0.131,
+     "homeProb": 0.736,
+     "drawProb": 0.145,
+     "awayProb": 0.119,
      "winner": "Arsenal",
-     "confidence": 72,
+     "confidence": 74,
      "dcTeam": "Arsenal",
-     "dcProb": 0.869
+     "dcProb": 0.881
     },
     {
      "no": 183,
      "home": "Brentford",
      "away": "Crystal Palace",
      "kickoff": "2027-01-02T15:00:00.000Z",
-     "homeProb": 0.57,
-     "drawProb": 0.211,
-     "awayProb": 0.219,
+     "homeProb": 0.602,
+     "drawProb": 0.198,
+     "awayProb": 0.2,
      "winner": "Brentford",
-     "confidence": 57,
+     "confidence": 60,
      "dcTeam": "Brentford",
-     "dcProb": 0.781
+     "dcProb": 0.8
     },
     {
      "no": 187,
      "home": "Liverpool",
      "away": "Coventry",
      "kickoff": "2027-01-02T15:00:00.000Z",
-     "homeProb": 0.587,
-     "drawProb": 0.204,
-     "awayProb": 0.209,
+     "homeProb": 0.625,
+     "drawProb": 0.189,
+     "awayProb": 0.186,
      "winner": "Liverpool",
-     "confidence": 59,
+     "confidence": 63,
      "dcTeam": "Liverpool",
-     "dcProb": 0.791
+     "dcProb": 0.814
     },
     {
      "no": 189,
      "home": "Nott'm Forest",
      "away": "Fulham",
      "kickoff": "2027-01-02T15:00:00.000Z",
-     "homeProb": 0.446,
-     "drawProb": 0.265,
-     "awayProb": 0.289,
+     "homeProb": 0.462,
+     "drawProb": 0.258,
+     "awayProb": 0.28,
      "winner": "Nott'm Forest",
-     "confidence": 45,
+     "confidence": 46,
      "dcTeam": "Nott'm Forest",
-     "dcProb": 0.711
+     "dcProb": 0.72
     },
     {
      "no": 190,
      "home": "Sunderland",
      "away": "Hull",
      "kickoff": "2027-01-02T15:00:00.000Z",
-     "homeProb": 0.339,
-     "drawProb": 0.318,
-     "awayProb": 0.343,
+     "homeProb": 0.33,
+     "drawProb": 0.307,
+     "awayProb": 0.363,
      "winner": "Hull",
-     "confidence": 34,
+     "confidence": 36,
      "dcTeam": "Hull",
-     "dcProb": 0.661
+     "dcProb": 0.67
     },
     {
      "no": 181,
      "home": "Bournemouth",
      "away": "Aston Villa",
      "kickoff": "2027-01-02T17:30:00.000Z",
-     "homeProb": 0.334,
-     "drawProb": 0.312,
-     "awayProb": 0.354,
-     "winner": "Aston Villa",
-     "confidence": 35,
-     "dcTeam": "Aston Villa",
-     "dcProb": 0.666
+     "homeProb": 0.37,
+     "drawProb": 0.303,
+     "awayProb": 0.327,
+     "winner": "Bournemouth",
+     "confidence": 37,
+     "dcTeam": "Bournemouth",
+     "dcProb": 0.673
     },
     {
      "no": 185,
      "home": "Chelsea",
      "away": "Newcastle",
      "kickoff": "2027-01-03T14:00:00.000Z",
-     "homeProb": 0.384,
-     "drawProb": 0.296,
-     "awayProb": 0.32,
+     "homeProb": 0.408,
+     "drawProb": 0.283,
+     "awayProb": 0.309,
      "winner": "Chelsea",
-     "confidence": 38,
+     "confidence": 41,
      "dcTeam": "Chelsea",
-     "dcProb": 0.68
+     "dcProb": 0.691
     },
     {
      "no": 188,
@@ -51164,21 +51144,21 @@
     ]
    },
    "pickRecord": {
-    "correct": 80,
-    "graded": 173,
-    "pct": 46.2,
+    "correct": 85,
+    "graded": 180,
+    "pct": 47.2,
     "bands": [
      {
       "label": "45–55%",
-      "n": 152,
-      "correct": 68,
-      "pct": 45
+      "n": 158,
+      "correct": 72,
+      "pct": 46
      },
      {
       "label": "55–65%",
-      "n": 18,
-      "correct": 10,
-      "pct": 56
+      "n": 19,
+      "correct": 11,
+      "pct": 58
      },
      {
       "label": "65%+",
@@ -51189,9 +51169,9 @@
     ],
     "recent": {
      "rounds": 5,
-     "correct": 19,
-     "graded": 43,
-     "pct": 44.2
+     "correct": 24,
+     "graded": 50,
+     "pct": 48
     }
    },
    "lastRound": {
@@ -51229,6 +51209,83 @@
       "confidence": 55,
       "winner": "Draw",
       "correct": false
+     },
+     {
+      "no": 172,
+      "home": "Coventry",
+      "away": "Brentford",
+      "hs": 1,
+      "as": 3,
+      "pick": "Brentford",
+      "confidence": 44,
+      "winner": "Brentford",
+      "correct": true
+     },
+     {
+      "no": 173,
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "hs": 0,
+      "as": 2,
+      "pick": "Bournemouth",
+      "confidence": 45,
+      "winner": "Bournemouth",
+      "correct": true
+     },
+     {
+      "no": 175,
+      "home": "Fulham",
+      "away": "Arsenal",
+      "hs": 1,
+      "as": 2,
+      "pick": "Arsenal",
+      "confidence": 61,
+      "winner": "Arsenal",
+      "correct": true
+     },
+     {
+      "no": 178,
+      "home": "Man Utd",
+      "away": "Sunderland",
+      "hs": 2,
+      "as": 0,
+      "pick": "Man Utd",
+      "confidence": 41,
+      "winner": "Man Utd",
+      "correct": true
+     },
+     {
+      "no": 179,
+      "home": "Newcastle",
+      "away": "Nott'm Forest",
+      "hs": 2,
+      "as": 2,
+      "pick": "Newcastle",
+      "confidence": 45,
+      "winner": "Draw",
+      "correct": false
+     },
+     {
+      "no": 171,
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "hs": 2,
+      "as": 5,
+      "pick": "Aston Villa",
+      "confidence": 41,
+      "winner": "Liverpool",
+      "correct": false
+     },
+     {
+      "no": 177,
+      "home": "Ipswich",
+      "away": "Chelsea",
+      "hs": 0,
+      "as": 4,
+      "pick": "Chelsea",
+      "confidence": 40,
+      "winner": "Chelsea",
+      "correct": true
      }
     ]
    },
@@ -53223,6 +53280,83 @@
        "confidence": 55,
        "winner": "Draw",
        "correct": false
+      },
+      {
+       "no": 172,
+       "home": "Coventry",
+       "away": "Brentford",
+       "hs": 1,
+       "as": 3,
+       "pick": "Brentford",
+       "confidence": 44,
+       "winner": "Brentford",
+       "correct": true
+      },
+      {
+       "no": 173,
+       "home": "Crystal Palace",
+       "away": "Bournemouth",
+       "hs": 0,
+       "as": 2,
+       "pick": "Bournemouth",
+       "confidence": 45,
+       "winner": "Bournemouth",
+       "correct": true
+      },
+      {
+       "no": 175,
+       "home": "Fulham",
+       "away": "Arsenal",
+       "hs": 1,
+       "as": 2,
+       "pick": "Arsenal",
+       "confidence": 61,
+       "winner": "Arsenal",
+       "correct": true
+      },
+      {
+       "no": 178,
+       "home": "Man Utd",
+       "away": "Sunderland",
+       "hs": 2,
+       "as": 0,
+       "pick": "Man Utd",
+       "confidence": 41,
+       "winner": "Man Utd",
+       "correct": true
+      },
+      {
+       "no": 179,
+       "home": "Newcastle",
+       "away": "Nott'm Forest",
+       "hs": 2,
+       "as": 2,
+       "pick": "Newcastle",
+       "confidence": 45,
+       "winner": "Draw",
+       "correct": false
+      },
+      {
+       "no": 171,
+       "home": "Aston Villa",
+       "away": "Liverpool",
+       "hs": 2,
+       "as": 5,
+       "pick": "Aston Villa",
+       "confidence": 41,
+       "winner": "Liverpool",
+       "correct": false
+      },
+      {
+       "no": 177,
+       "home": "Ipswich",
+       "away": "Chelsea",
+       "hs": 0,
+       "as": 4,
+       "pick": "Chelsea",
+       "confidence": 40,
+       "winner": "Chelsea",
+       "correct": true
       }
      ]
     }
@@ -53258,7 +53392,7 @@
       "kickoff": "2027-01-02T12:30:00Z",
       "loggedAt": "2026-12-30T23:51:56.969Z",
       "status": "pending",
-      "closePrice": 1.77
+      "closePrice": 1.78
      }
     ],
     "predictions": [
@@ -53362,11 +53496,11 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2026-12-30T23:51:56.969Z",
+    "updatedAt": "2026-12-31T01:27:35.126Z",
     "source": "lock"
    },
    "seasonOver": false,
-   "lastKickoff": "2026-12-29T20:15:00.000Z"
+   "lastKickoff": "2026-12-30T20:15:00.000Z"
   }
  },
  "sidePots": {
@@ -56623,11 +56757,6 @@
  },
  "log": [
   {
-   "ts": "2026-12-08T03:17:00.111Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched; NFL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-12-08T12:43:01.688Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -56921,6 +57050,11 @@
    "ts": "2026-12-30T23:51:57.188Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2026-12-31T01:27:35.512Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
@@ -56943,7 +57077,8 @@
        "edge": 0.091,
        "kickoff": "2026-12-31T00:00:00.000Z",
        "edgeCause": "model-signal",
-       "status": "pending"
+       "status": "pending",
+       "closePrice": 1.23
       },
       {
        "id": "nba-r20261230-473",
@@ -56957,7 +57092,8 @@
        "edge": 0.055,
        "kickoff": "2026-12-31T03:00:00.000Z",
        "edgeCause": "model-signal",
-       "status": "pending"
+       "status": "pending",
+       "closePrice": 1.54
       },
       {
        "id": "nfl-r17-248",
@@ -56971,7 +57107,8 @@
        "edge": 0.202,
        "kickoff": "2027-01-03T18:00:00.000Z",
        "edgeCause": "model-signal",
-       "status": "pending"
+       "status": "pending",
+       "closePrice": 1.8
       }
      ],
      "prob": 0.401,
