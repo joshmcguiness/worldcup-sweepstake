@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T01:45:30.436Z",
+ "updatedAt": "2027-01-01T14:45:51.354Z",
  "finished": true,
  "config": {
   "players": [
@@ -16279,19 +16279,64 @@
    ],
    "predictions": [
     {
-     "no": 482,
-     "home": "Phoenix Suns",
-     "away": "New York Knicks",
-     "kickoff": "2027-01-01T02:00:00.000Z",
-     "homeProb": 0.599,
-     "winner": "Phoenix Suns",
-     "confidence": 60
+     "no": 483,
+     "home": "Washington Wizards",
+     "away": "San Antonio Spurs",
+     "kickoff": "2027-01-01T22:00:00.000Z",
+     "homeProb": 0.137,
+     "winner": "San Antonio Spurs",
+     "confidence": 86
+    },
+    {
+     "no": 484,
+     "home": "Detroit Pistons",
+     "away": "Orlando Magic",
+     "kickoff": "2027-01-02T00:30:00.000Z",
+     "homeProb": 0.7,
+     "winner": "Detroit Pistons",
+     "confidence": 70
+    },
+    {
+     "no": 485,
+     "home": "Toronto Raptors",
+     "away": "LA Clippers",
+     "kickoff": "2027-01-02T00:30:00.000Z",
+     "homeProb": 0.709,
+     "winner": "Toronto Raptors",
+     "confidence": 71
+    },
+    {
+     "no": 486,
+     "home": "Milwaukee Bucks",
+     "away": "Philadelphia 76ers",
+     "kickoff": "2027-01-02T01:00:00.000Z",
+     "homeProb": 0.23,
+     "winner": "Philadelphia 76ers",
+     "confidence": 77
+    },
+    {
+     "no": 487,
+     "home": "Houston Rockets",
+     "away": "Dallas Mavericks",
+     "kickoff": "2027-01-02T01:30:00.000Z",
+     "homeProb": 0.659,
+     "winner": "Houston Rockets",
+     "confidence": 66
+    },
+    {
+     "no": 488,
+     "home": "Utah Jazz",
+     "away": "Boston Celtics",
+     "kickoff": "2027-01-02T02:30:00.000Z",
+     "homeProb": 0.138,
+     "winner": "Boston Celtics",
+     "confidence": 86
     }
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2027-01-01T02:00:00.000Z",
-   "nextRoundNumber": 20261231,
+   "nextKickoff": "2027-01-01T22:00:00.000Z",
+   "nextRoundNumber": 20270101,
    "seasonOver": false,
    "lastKickoff": "2026-12-30T03:30:00.000Z",
    "teams": 30,
@@ -22744,7 +22789,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2027-01-01T01:45:29.735Z"
+    "updatedAt": "2027-01-01T14:45:50.487Z"
    }
   },
   "afl": {
@@ -44317,19 +44362,6 @@
    ],
    "predictions": [
     {
-     "no": 294,
-     "home": "Millwall",
-     "away": "Wolverhampton Wanderers",
-     "kickoff": "2027-01-01T12:30:00.000Z",
-     "homeProb": 0.331,
-     "drawProb": 0.309,
-     "awayProb": 0.36,
-     "winner": "Wolverhampton Wanderers",
-     "confidence": 36,
-     "dcTeam": "Wolverhampton Wanderers",
-     "dcProb": 0.669
-    },
-    {
      "no": 289,
      "home": "Birmingham City",
      "away": "Portsmouth",
@@ -44475,7 +44507,7 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2027-01-01T12:30:00.000Z",
+   "nextKickoff": "2027-01-01T15:00:00.000Z",
    "nextRoundNumber": 25,
    "teams": 30,
    "expectedStart": "14 August 2026",
@@ -48347,15 +48379,6 @@
     ],
     "predictions": [
      {
-      "no": 294,
-      "home": 0.355,
-      "away": 0.368,
-      "draw": 0.277,
-      "xgHome": 1.285,
-      "xgAway": 1.313,
-      "ready": true
-     },
-     {
       "no": 289,
       "home": 0.508,
       "away": 0.23,
@@ -48378,7 +48401,7 @@
       "home": 0.411,
       "away": 0.309,
       "draw": 0.28,
-      "xgHome": 1.366,
+      "xgHome": 1.367,
       "xgAway": 1.152,
       "ready": true
      },
@@ -48387,7 +48410,7 @@
       "home": 0.656,
       "away": 0.135,
       "draw": 0.209,
-      "xgHome": 2.063,
+      "xgHome": 2.062,
       "xgAway": 0.825,
       "ready": true
      },
@@ -48405,8 +48428,8 @@
       "home": 0.483,
       "away": 0.31,
       "draw": 0.207,
-      "xgHome": 2.27,
-      "xgAway": 1.814,
+      "xgHome": 2.269,
+      "xgAway": 1.813,
       "ready": true
      },
      {
@@ -48414,7 +48437,7 @@
       "home": 0.54,
       "away": 0.214,
       "draw": 0.246,
-      "xgHome": 1.755,
+      "xgHome": 1.754,
       "xgAway": 1.021,
       "ready": true
      },
@@ -48433,7 +48456,7 @@
       "away": 0.258,
       "draw": 0.283,
       "xgHome": 1.403,
-      "xgAway": 0.984,
+      "xgAway": 0.985,
       "ready": true
      },
      {
@@ -48464,7 +48487,7 @@
      "judgeAt": 40
     },
     "modelGames": 30,
-    "updatedAt": "2027-01-01T01:45:28.218Z",
+    "updatedAt": "2027-01-01T14:45:49.105Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -53383,7 +53406,7 @@
       "home": 0.581,
       "away": 0.195,
       "draw": 0.223,
-      "xgHome": 2.002,
+      "xgHome": 2.001,
       "xgAway": 1.083,
       "ready": true
      },
@@ -53392,7 +53415,7 @@
       "home": 0.785,
       "away": 0.068,
       "draw": 0.147,
-      "xgHome": 2.569,
+      "xgHome": 2.568,
       "xgAway": 0.645,
       "ready": true
      },
@@ -53447,7 +53470,7 @@
       "away": 0.27,
       "draw": 0.23,
       "xgHome": 1.939,
-      "xgAway": 1.385,
+      "xgAway": 1.384,
       "ready": true
      },
      {
@@ -53469,7 +53492,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2027-01-01T01:45:29.732Z",
+    "updatedAt": "2027-01-01T14:45:50.486Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -56730,11 +56753,6 @@
  },
  "log": [
   {
-   "ts": "2026-12-10T04:50:04.773Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-12-10T22:15:13.054Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -57026,6 +57044,11 @@
   },
   {
    "ts": "2027-01-01T01:45:30.436Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2027-01-01T14:45:51.354Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
