@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T14:45:51.354Z",
+ "updatedAt": "2027-01-01T21:06:28.942Z",
  "finished": true,
  "config": {
   "players": [
@@ -22789,7 +22789,7 @@
      "roi": 46.3,
      "judgeAt": 60
     },
-    "updatedAt": "2027-01-01T14:45:50.487Z"
+    "updatedAt": "2027-01-01T21:06:28.310Z"
    }
   },
   "afl": {
@@ -44362,153 +44362,166 @@
    ],
    "predictions": [
     {
-     "no": 289,
-     "home": "Birmingham City",
-     "away": "Portsmouth",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.477,
-     "drawProb": 0.251,
-     "awayProb": 0.272,
-     "winner": "Birmingham City",
-     "confidence": 48,
-     "dcTeam": "Birmingham City",
-     "dcProb": 0.728
-    },
-    {
-     "no": 290,
-     "home": "Bristol City",
-     "away": "West Ham United",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.248,
-     "drawProb": 0.232,
-     "awayProb": 0.52,
+     "no": 311,
+     "home": "West Ham United",
+     "away": "Swansea City",
+     "kickoff": "2027-01-15T20:00:00.000Z",
+     "homeProb": 0.436,
+     "drawProb": 0.27,
+     "awayProb": 0.294,
      "winner": "West Ham United",
-     "confidence": 52,
+     "confidence": 44,
      "dcTeam": "West Ham United",
-     "dcProb": 0.752
+     "dcProb": 0.706
     },
     {
-     "no": 292,
-     "home": "Derby County",
-     "away": "Blackburn Rovers",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.363,
-     "drawProb": 0.307,
-     "awayProb": 0.33,
-     "winner": "Derby County",
-     "confidence": 36,
-     "dcTeam": "Derby County",
-     "dcProb": 0.67
-    },
-    {
-     "no": 293,
-     "home": "Middlesbrough",
-     "away": "Preston North End",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.635,
-     "drawProb": 0.185,
-     "awayProb": 0.18,
-     "winner": "Middlesbrough",
-     "confidence": 64,
-     "dcTeam": "Middlesbrough",
-     "dcProb": 0.82
-    },
-    {
-     "no": 295,
-     "home": "Norwich City",
-     "away": "Lincoln City",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.573,
-     "drawProb": 0.21,
-     "awayProb": 0.217,
-     "winner": "Norwich City",
-     "confidence": 57,
-     "dcTeam": "Norwich City",
-     "dcProb": 0.783
-    },
-    {
-     "no": 296,
-     "home": "Southampton",
-     "away": "Cardiff City",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.468,
-     "drawProb": 0.255,
-     "awayProb": 0.277,
-     "winner": "Southampton",
-     "confidence": 47,
-     "dcTeam": "Southampton",
-     "dcProb": 0.723
-    },
-    {
-     "no": 297,
-     "home": "Swansea City",
-     "away": "Charlton Athletic",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.498,
-     "drawProb": 0.242,
-     "awayProb": 0.26,
-     "winner": "Swansea City",
-     "confidence": 50,
-     "dcTeam": "Swansea City",
-     "dcProb": 0.74
-    },
-    {
-     "no": 298,
-     "home": "Watford",
-     "away": "Queens Park Rangers",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.314,
-     "drawProb": 0.29,
-     "awayProb": 0.396,
+     "no": 308,
+     "home": "Queens Park Rangers",
+     "away": "Birmingham City",
+     "kickoff": "2027-01-16T12:30:00.000Z",
+     "homeProb": 0.356,
+     "drawProb": 0.311,
+     "awayProb": 0.333,
      "winner": "Queens Park Rangers",
-     "confidence": 40,
+     "confidence": 36,
      "dcTeam": "Queens Park Rangers",
-     "dcProb": 0.686
+     "dcProb": 0.667
     },
     {
-     "no": 299,
-     "home": "West Bromwich Albion",
-     "away": "Stoke City",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.408,
-     "drawProb": 0.283,
-     "awayProb": 0.309,
+     "no": 310,
+     "home": "Stoke City",
+     "away": "Derby County",
+     "kickoff": "2027-01-16T12:30:00.000Z",
+     "homeProb": 0.527,
+     "drawProb": 0.229,
+     "awayProb": 0.244,
+     "winner": "Stoke City",
+     "confidence": 53,
+     "dcTeam": "Stoke City",
+     "dcProb": 0.756
+    },
+    {
+     "no": 312,
+     "home": "Wolverhampton Wanderers",
+     "away": "Burnley",
+     "kickoff": "2027-01-16T12:30:00.000Z",
+     "homeProb": 0.57,
+     "drawProb": 0.211,
+     "awayProb": 0.219,
+     "winner": "Wolverhampton Wanderers",
+     "confidence": 57,
+     "dcTeam": "Wolverhampton Wanderers",
+     "dcProb": 0.781
+    },
+    {
+     "no": 301,
+     "home": "Blackburn Rovers",
+     "away": "West Bromwich Albion",
+     "kickoff": "2027-01-16T15:00:00.000Z",
+     "homeProb": 0.315,
+     "drawProb": 0.291,
+     "awayProb": 0.394,
      "winner": "West Bromwich Albion",
-     "confidence": 41,
+     "confidence": 39,
      "dcTeam": "West Bromwich Albion",
+     "dcProb": 0.685
+    },
+    {
+     "no": 302,
+     "home": "Bolton Wanderers",
+     "away": "Southampton",
+     "kickoff": "2027-01-16T15:00:00.000Z",
+     "homeProb": 0.336,
+     "drawProb": 0.314,
+     "awayProb": 0.35,
+     "winner": "Southampton",
+     "confidence": 35,
+     "dcTeam": "Southampton",
+     "dcProb": 0.664
+    },
+    {
+     "no": 303,
+     "home": "Cardiff City",
+     "away": "Middlesbrough",
+     "kickoff": "2027-01-16T15:00:00.000Z",
+     "homeProb": 0.295,
+     "drawProb": 0.271,
+     "awayProb": 0.434,
+     "winner": "Middlesbrough",
+     "confidence": 43,
+     "dcTeam": "Middlesbrough",
+     "dcProb": 0.705
+    },
+    {
+     "no": 305,
+     "home": "Lincoln City",
+     "away": "Millwall",
+     "kickoff": "2027-01-16T15:00:00.000Z",
+     "homeProb": 0.309,
+     "drawProb": 0.284,
+     "awayProb": 0.407,
+     "winner": "Millwall",
+     "confidence": 41,
+     "dcTeam": "Millwall",
      "dcProb": 0.691
     },
     {
-     "no": 300,
-     "home": "Wrexham",
-     "away": "Bolton Wanderers",
-     "kickoff": "2027-01-01T15:00:00.000Z",
-     "homeProb": 0.448,
-     "drawProb": 0.264,
-     "awayProb": 0.288,
-     "winner": "Wrexham",
-     "confidence": 45,
-     "dcTeam": "Wrexham",
-     "dcProb": 0.712
+     "no": 306,
+     "home": "Portsmouth",
+     "away": "Norwich City",
+     "kickoff": "2027-01-16T15:00:00.000Z",
+     "homeProb": 0.308,
+     "drawProb": 0.283,
+     "awayProb": 0.409,
+     "winner": "Norwich City",
+     "confidence": 41,
+     "dcTeam": "Norwich City",
+     "dcProb": 0.692
     },
     {
-     "no": 291,
-     "home": "Burnley",
-     "away": "Sheffield United",
-     "kickoff": "2027-01-01T17:30:00.000Z",
-     "homeProb": 0.311,
-     "drawProb": 0.285,
-     "awayProb": 0.404,
+     "no": 307,
+     "home": "Preston North End",
+     "away": "Wrexham",
+     "kickoff": "2027-01-16T15:00:00.000Z",
+     "homeProb": 0.291,
+     "drawProb": 0.267,
+     "awayProb": 0.442,
+     "winner": "Wrexham",
+     "confidence": 44,
+     "dcTeam": "Wrexham",
+     "dcProb": 0.709
+    },
+    {
+     "no": 309,
+     "home": "Sheffield United",
+     "away": "Bristol City",
+     "kickoff": "2027-01-16T15:00:00.000Z",
+     "homeProb": 0.592,
+     "drawProb": 0.202,
+     "awayProb": 0.206,
      "winner": "Sheffield United",
-     "confidence": 40,
+     "confidence": 59,
      "dcTeam": "Sheffield United",
-     "dcProb": 0.689
+     "dcProb": 0.794
+    },
+    {
+     "no": 304,
+     "home": "Charlton Athletic",
+     "away": "Watford",
+     "kickoff": "2027-01-17T12:00:00.000Z",
+     "homeProb": 0.45,
+     "drawProb": 0.263,
+     "awayProb": 0.287,
+     "winner": "Charlton Athletic",
+     "confidence": 45,
+     "dcTeam": "Charlton Athletic",
+     "dcProb": 0.713
     }
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2027-01-01T15:00:00.000Z",
-   "nextRoundNumber": 25,
+   "nextKickoff": "2027-01-15T20:00:00.000Z",
+   "nextRoundNumber": 26,
    "teams": 30,
    "expectedStart": "14 August 2026",
    "awaitingFixtures": false,
@@ -48379,102 +48392,111 @@
     ],
     "predictions": [
      {
-      "no": 289,
-      "home": 0.508,
-      "away": 0.23,
-      "draw": 0.262,
-      "xgHome": 1.596,
-      "xgAway": 0.994,
+      "no": 311,
+      "home": 0.567,
+      "away": 0.205,
+      "draw": 0.228,
+      "xgHome": 1.954,
+      "xgAway": 1.101,
       "ready": true
      },
      {
-      "no": 290,
-      "home": 0.241,
-      "away": 0.51,
-      "draw": 0.249,
-      "xgHome": 1.118,
-      "xgAway": 1.723,
+      "no": 308,
+      "home": 0.412,
+      "away": 0.328,
+      "draw": 0.26,
+      "xgHome": 1.523,
+      "xgAway": 1.337,
       "ready": true
      },
      {
-      "no": 292,
-      "home": 0.411,
-      "away": 0.309,
-      "draw": 0.28,
-      "xgHome": 1.367,
-      "xgAway": 1.152,
+      "no": 310,
+      "home": 0.562,
+      "away": 0.198,
+      "draw": 0.241,
+      "xgHome": 1.806,
+      "xgAway": 0.983,
       "ready": true
      },
      {
-      "no": 293,
-      "home": 0.656,
-      "away": 0.135,
-      "draw": 0.209,
-      "xgHome": 2.062,
-      "xgAway": 0.825,
+      "no": 312,
+      "home": 0.613,
+      "away": 0.169,
+      "draw": 0.218,
+      "xgHome": 2.031,
+      "xgAway": 0.976,
       "ready": true
      },
      {
-      "no": 295,
-      "home": 0.596,
-      "away": 0.171,
-      "draw": 0.233,
-      "xgHome": 1.86,
-      "xgAway": 0.893,
+      "no": 301,
+      "home": 0.33,
+      "away": 0.383,
+      "draw": 0.286,
+      "xgHome": 1.165,
+      "xgAway": 1.274,
       "ready": true
      },
      {
-      "no": 296,
-      "home": 0.483,
-      "away": 0.31,
-      "draw": 0.207,
-      "xgHome": 2.269,
-      "xgAway": 1.813,
+      "no": 302,
+      "home": 0.491,
+      "away": 0.286,
+      "draw": 0.223,
+      "xgHome": 2.033,
+      "xgAway": 1.522,
       "ready": true
      },
      {
-      "no": 297,
-      "home": 0.54,
-      "away": 0.214,
-      "draw": 0.246,
-      "xgHome": 1.754,
-      "xgAway": 1.021,
+      "no": 303,
+      "home": 0.338,
+      "away": 0.433,
+      "draw": 0.229,
+      "xgHome": 1.658,
+      "xgAway": 1.89,
       "ready": true
      },
      {
-      "no": 298,
-      "home": 0.385,
-      "away": 0.348,
+      "no": 305,
+      "home": 0.341,
+      "away": 0.382,
+      "draw": 0.277,
+      "xgHome": 1.247,
+      "xgAway": 1.334,
+      "ready": true
+     },
+     {
+      "no": 306,
+      "home": 0.342,
+      "away": 0.373,
+      "draw": 0.285,
+      "xgHome": 1.201,
+      "xgAway": 1.266,
+      "ready": true
+     },
+     {
+      "no": 307,
+      "home": 0.342,
+      "away": 0.356,
+      "draw": 0.302,
+      "xgHome": 1.1,
+      "xgAway": 1.127,
+      "ready": true
+     },
+     {
+      "no": 309,
+      "home": 0.564,
+      "away": 0.188,
+      "draw": 0.248,
+      "xgHome": 1.727,
+      "xgAway": 0.898,
+      "ready": true
+     },
+     {
+      "no": 304,
+      "home": 0.416,
+      "away": 0.316,
       "draw": 0.268,
-      "xgHome": 1.413,
-      "xgAway": 1.333,
-      "ready": true
-     },
-     {
-      "no": 299,
-      "home": 0.46,
-      "away": 0.258,
-      "draw": 0.283,
-      "xgHome": 1.403,
-      "xgAway": 0.985,
-      "ready": true
-     },
-     {
-      "no": 300,
-      "home": 0.424,
-      "away": 0.312,
-      "draw": 0.264,
-      "xgHome": 1.509,
-      "xgAway": 1.262,
-      "ready": true
-     },
-     {
-      "no": 291,
-      "home": 0.325,
-      "away": 0.417,
-      "draw": 0.258,
-      "xgHome": 1.342,
-      "xgAway": 1.549,
+      "xgHome": 1.465,
+      "xgAway": 1.245,
       "ready": true
      }
     ],
@@ -48486,8 +48508,8 @@
      "clv": 11.2,
      "judgeAt": 40
     },
-    "modelGames": 30,
-    "updatedAt": "2027-01-01T14:45:49.105Z",
+    "modelGames": 24,
+    "updatedAt": "2027-01-01T21:06:25.900Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -50380,25 +50402,12 @@
    ],
    "inSeason": true,
    "started": true,
-   "nextKickoff": "2027-01-01T20:00:00.000Z",
+   "nextKickoff": "2027-01-02T12:30:00.000Z",
    "nextRoundNumber": 19,
    "teams": 23,
    "expectedStart": "mid-August 2026 (expected)",
    "awaitingFixtures": false,
    "predictions": [
-    {
-     "no": 186,
-     "home": "Leeds",
-     "away": "Everton",
-     "kickoff": "2027-01-01T20:00:00.000Z",
-     "homeProb": 0.554,
-     "drawProb": 0.218,
-     "awayProb": 0.228,
-     "winner": "Leeds",
-     "confidence": 55,
-     "dcTeam": "Leeds",
-     "dcProb": 0.772
-    },
     {
      "no": 184,
      "home": "Brighton",
@@ -53388,19 +53397,10 @@
       "kickoff": "2027-01-02T12:30:00Z",
       "loggedAt": "2026-12-30T23:51:56.969Z",
       "status": "pending",
-      "closePrice": 1.8
+      "closePrice": 1.77
      }
     ],
     "predictions": [
-     {
-      "no": 186,
-      "home": 0.518,
-      "away": 0.216,
-      "draw": 0.266,
-      "xgHome": 1.562,
-      "xgAway": 0.92,
-      "ready": true
-     },
      {
       "no": 184,
       "home": 0.581,
@@ -53433,7 +53433,7 @@
       "home": 0.694,
       "away": 0.128,
       "draw": 0.178,
-      "xgHome": 2.466,
+      "xgHome": 2.465,
       "xgAway": 0.986,
       "ready": true
      },
@@ -53492,7 +53492,7 @@
      "judgeAt": 40
     },
     "modelGames": 23,
-    "updatedAt": "2027-01-01T14:45:50.486Z",
+    "updatedAt": "2027-01-01T21:06:28.307Z",
     "source": "lock"
    },
    "seasonOver": false,
@@ -56753,11 +56753,6 @@
  },
  "log": [
   {
-   "ts": "2026-12-10T22:15:13.054Z",
-   "source": "scheduled",
-   "note": "betting-era refresh — NBA odds fetched (closing); EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
-  },
-  {
    "ts": "2026-12-11T06:53:42.172Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
@@ -57051,6 +57046,11 @@
    "ts": "2027-01-01T14:45:51.354Z",
    "source": "scheduled",
    "note": "betting-era refresh — NBA odds fetched; EFL Championship odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
+  },
+  {
+   "ts": "2027-01-01T21:06:28.942Z",
+   "source": "scheduled",
+   "note": "betting-era refresh — NBA odds fetched; EPL odds fetched; MLB pitcher calls: 0 upcoming games evaluated, 0 qualify, prices via none"
   }
  ],
  "multis": {
